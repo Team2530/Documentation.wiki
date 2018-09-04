@@ -1,0 +1,12 @@
+Documentation From CTR Electronics: 
+http://www.ctr-electronics.com/downloads/api/cpp/html/index.html
+
+Documentation From Wip:
+Java - http://first.wpi.edu/FRC/roborio/release/docs/java/
+
+Examples in C++: 
+https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/C%2B%2B
+
+FRC Website for C++ Programming:
+https://wpilib.screenstepslive.com/s/currentCS/m/cpp
+
