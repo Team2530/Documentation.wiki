@@ -1,5 +1,5 @@
 
-How to update the robo rio image.
+# How to update the robo rio image.
 
 1. Conect with ethernet to radio (which is connected to the robo rio)
 2. Open roboRIO Imaging tool
