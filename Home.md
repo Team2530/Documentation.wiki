@@ -6,6 +6,7 @@ Dear Scouts, [here](./Scouting-Portal) is a landing page for you guys. It will h
 
 Topics we have here:
 - [Setup Raspberry Pi and Pixy2](https://github.com/Team2530/Documentation/wiki/Raspberry-Pi-and-Pixy-Docs)
+- [Programming Reference Links](./Programming-Reference-Links)
 
 To be written:
 - [Setting up GitHub & GitKraken](./Setting-up-GitHub-&-GitKraken)
