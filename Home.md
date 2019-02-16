@@ -2,7 +2,7 @@ Welcome to the Documentation wiki!
 
 Before you continue, please read [about how to make documentation.](../How-to-create-documentation)
 
-Dear Scouts, [here](../Scouting-Portal) is a landing page for you guys. It will have links to scouting info on different teams.
+Dear Scouts, [here](./Scouting-Portal) is a landing page for you guys. It will have links to scouting info on different teams.
 
 Topics we have here:
 To be written:
