@@ -5,10 +5,8 @@ Before you continue, please read [about how to make documentation.](./How-to-cre
 Dear Scouts, [here](./Scouting-Portal) is a landing page for you guys. It will have links to scouting info on different teams.
 
 Topics we have here:
+- [Setup Raspberry Pi and Pixy2](https://github.com/Team2530/Documentation/wiki/Raspberry-Pi-and-Pixy-Docs)
+
 To be written:
 - [Setting up GitHub & GitKraken](./Setting-up-GitHub-&-GitKraken)
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
-- [Setup Raspberry Pi and Pixy2](https://github.com/Team2530/Documentation/wiki/Raspberry-Pi-and-Pixy-Docs)
--
--
--
