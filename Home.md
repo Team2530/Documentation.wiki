@@ -1,9 +1,14 @@
 Welcome to the Documentation wiki!
 
+Before you continue, please read [about how to make documentation.](../How-to-create-documentation)
+
+Dear Scouts, [here](../Scouting-Portal) is a landing page for you guys. It will have links to scouting info on different teams.
+
 Topics we have here:
-- [Setting up GitHub & GitKraken](./Setting-up-GitHub-&-GitKraken)
-- [Setting up Visual Studio Code](./Setting-up-VSCode)
--
+To be written:
+- [Setting up GitHub & GitKraken](../Setting-up-GitHub-&-GitKraken)
+- [Setting up Visual Studio Code](../Setting-up-VSCode)
+- 
 -
 -
 -
