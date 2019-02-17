@@ -4,4 +4,6 @@ NOTE: when creating a new scouting page, paste [the code from this](./Generic-Sc
 - [Team 3055](./t3055) (Absent)
 - [Team 4021](./t4021)
 - [Team 5019](./t5019) (Absent)
+- [Team 5903](./t5903)
 - [Team 5914](./t5914)
+
