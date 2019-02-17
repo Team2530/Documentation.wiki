@@ -1,4 +1,4 @@
-It's pretty simple, really.
+It's pretty simple, really, but there are faster ways for different pages.
 
 - Step one: [go to the team wiki.](../)
 - Step two: Click the button that says "New Page"
@@ -6,3 +6,13 @@ It's pretty simple, really.
 - Step four: Write accurate and helpful documentation about the topic you are writing about.
 
 Done!
+
+# Scouting Pages
+
+For Scouting, there's a quick and easy way to make new pages without extra steps which is not immediately obvious.
+- First, go the the [Scouting portal](./Scouting-Portal) and click "Edit." 
+- For the ease of reference, add the team in the same way as the other entries, in numerical order.
+- Once you've done that, save and click the link you've added.
+- That will take you to a pre-named new page.
+- Go to the Scouting table template, and paste it into the entry box.
+- Fill in the data you have, and save to finish.
