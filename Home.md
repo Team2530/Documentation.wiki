@@ -1,7 +1,7 @@
 Welcome to the Documentation wiki!
 
-###[Scouting Portal](./Scouting-Portal)
-#####[How to create documentation.](./How-to-create-documentation)
+### [Scouting Portal](./Scouting-Portal)
+#### [How to create documentation.](./How-to-create-documentation)
 
 Topics we have here:
 - [Setup Raspberry Pi and Pixy2](https://github.com/Team2530/Documentation/wiki/Raspberry-Pi-and-Pixy-Docs)
