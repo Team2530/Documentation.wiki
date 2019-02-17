@@ -12,5 +12,5 @@ For Scouting, there's a quick and easy way to make new pages without extra steps
 - For the ease of reference, add the team in the same way as the other entries, in numerical order.
 - Once you've done that, save and click the link you've added.
 - That will take you to a pre-named new page.
-- Go to the Scouting table template, and paste it into the entry box.
+- Go to the [Scouting table template](./Generic-Scouting-Form), and paste it into the entry box.
 - Fill in the data you have, and save to finish.
