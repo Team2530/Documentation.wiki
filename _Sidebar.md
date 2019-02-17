@@ -1,3 +1,7 @@
+# Quick Links
+## [Home](./Home)
+## [Scouting Portal](./Scouting-Portal)
+
 # Getting Started
 ## Setting Up JAVA
 ## [Setting up VSCode](./Setting-up-vscode)
