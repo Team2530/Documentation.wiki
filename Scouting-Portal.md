@@ -5,7 +5,7 @@ NOTE: when creating a new scouting page, paste [the contents of this](./Generic-
 - [Team 2977](./t2977)
 - [Team 3055](./t3055) (absent) (10,000 lakes regional)
 - [Team 3090](./t3090)
-- [Team 4021](./t4021) (iowa regional
+- [Team 4021](./t4021) (iowa regional)
 - [Team 4859](./t4859)
 - [Team 5019](./t5019)
 - [Team 5003](./t5003)
