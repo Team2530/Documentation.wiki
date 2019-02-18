@@ -6,6 +6,7 @@ Welcome to the Documentation wiki!
 Topics we have here:
 - [Setup Raspberry Pi and Pixy2](https://github.com/Team2530/Documentation/wiki/Raspberry-Pi-and-Pixy-Docs)
 - [Programming Reference Links](./Programming-Reference-Links)
+- [Updating the RoboRIO](./Updating-the-RoboRIO)
 
 Troubleshooting:
 - [PCM Troubleshooting](./PCM-Troubleshooting)
