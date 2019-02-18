@@ -18,12 +18,6 @@ Phoenix Tuner is a pretty simple piece of software. It's mostly automatic.
   - Press Self-Test at the bottom to get the diagnostic readout
   - Interpret the cause, then press Blink at the bottom to clear it
 
-## Problems we have encountered in the past
-
-- Upon first connection of CAN wires, the motor controllers all got assigned the same ID of 0 on the CAN bus.
-  - The solution was simple, click the slot for the duplicates, and change the ID over and over again until each controller has its own ID
-  - Be cautious, however, as this changes which is which in the code, and could cause problems if, say, the back left motor was previously coded as ID 4, and now appears as ID 2 to the robot. 
-
 - Another use of Phoenix Tuner is updating the firmware of the PDP, PCM, and motor controllers. 
   - On the Can Device page, the bottom has a section for upgrading the firmware.
   - All you have to do is select the CAN device you wish to upgrade
@@ -32,3 +26,9 @@ Phoenix Tuner is a pretty simple piece of software. It's mostly automatic.
   - It contains some subfolders, which each contain different firmware files
   - Find and select the firmware files for the device you are trying to update
   - Press the Update Device button, or select "Update all _______ Devices" to do all of them, one after another, all at once.
+
+## Problems we have encountered in the past
+
+- Upon first connection of CAN wires, the motor controllers all got assigned the same ID of 0 on the CAN bus.
+  - The solution was simple, click the slot for the duplicates, and change the ID over and over again until each controller has its own ID
+  - Be cautious, however, as this changes which is which in the code, and could cause problems if, say, the back left motor was previously coded as ID 4, and now appears as ID 2 to the robot. 
