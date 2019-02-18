@@ -6,6 +6,8 @@ Phoenix Tuner is a pretty simple piece of software. It's mostly automatic.
 2. Launch Phoenix Tuner
 3. Read through the text at the top of the tab labeled "Robot Controller Install."
 4. Follow its instructions, and wait until it's done.
+5. The diagnostic server is now installed, and Phoenix tuner can now be used.
+6. To start viewing CAN devices, it needs to know where to look; Put either the team number or the IP of the RoboRIO (usually 10.25.30.2) into the Diagnostic Server Address box on the Robot Controller Install tab. It will autoconnect and start displaying CAN devices, of which the list will continually update. No need to manually refresh.
 
 ## General Use
 
