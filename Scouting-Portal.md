@@ -1,5 +1,6 @@
 NOTE: when creating a new scouting page, paste [the contents of this](./Generic-Scouting-Form) into your new page.
 
+- [Team 2526](./t2526)
 - [Team 2977](./t2977)
 - [Team 3055](./t3055) (Absent)
 - [Team 3090](./t3090)
