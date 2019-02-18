@@ -9,7 +9,7 @@ Topics we have here:
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 
 Troubleshooting:
-- [Phoenix Tuner & Assorted Troubleshooting](./Phoenix-Tuner-&-Assorted Troubleshooting)
+- [Phoenix Tuner & Assorted Troubleshooting](./Phoenix-Tuner-&-Assorted-Troubleshooting)
 - [Driver Station Dashboard](./DS-Dashboard-Setting)
 - [PCM Troubleshooting](./PCM-Troubleshooting)
 
