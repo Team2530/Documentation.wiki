@@ -12,4 +12,5 @@ NOTE: when creating a new scouting page, paste [the contents of this](./Generic-
 - [Team 5339](./t5339)
 - [Team 5903](./t5903)
 - [Team 5914](./t5914)
+- [Team 6166](./t6166) (absent)
 
