@@ -11,5 +11,5 @@ Troubleshooting:
 - [PCM Troubleshooting](./PCM-Troubleshooting)
 
 To be written:
-- [Setting up GitHub & GitKraken](./Setting-up-GitHub-&-GitKraken)
+- [Setting up GitHub & GitKraken](./Setting-up-Git)
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
