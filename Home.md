@@ -1,6 +1,7 @@
 Welcome to the Documentation wiki!
 
 ### [Scouting Portal](./Scouting-Portal)
+#### [Pit Checklist](./Pit-Checklist)
 #### [How to create documentation and scouting pages.](./How-to-create-pages)
 
 Topics we have here:
