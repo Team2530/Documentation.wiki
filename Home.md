@@ -4,12 +4,12 @@ Welcome to the Documentation wiki!
 #### [How to create documentation and scouting pages.](./How-to-create-pages)
 
 Topics we have here:
+- [Phoenix Tuner Use](./Phoenix-Tuner-Use)
 - [Setup Raspberry Pi and Pixy2](https://github.com/Team2530/Documentation/wiki/Raspberry-Pi-and-Pixy-Docs)
 - [Programming Reference Links](./Programming-Reference-Links)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 
 Troubleshooting:
-- [Phoenix Tuner & Assorted Troubleshooting](./Phoenix-Tuner-&-Assorted-Troubleshooting)
 - [Driver Station Dashboard](./DS-Dashboard-Setting)
 - [PCM Troubleshooting](./PCM-Troubleshooting)
 
