@@ -9,6 +9,7 @@ Topics we have here:
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 
 Troubleshooting:
+- [Fixing a Sticky Fault](./Fixing-a-Sticky-Fault)
 - [Driver Station Dashboard](./DS-Dashboard-Setting)
 - [PCM Troubleshooting](./PCM-Troubleshooting)
 
