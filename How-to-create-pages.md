@@ -1,8 +1,8 @@
 # General Pages
 
 - Step one: [go to the team wiki.](../)
-- Step two: Click the button that says "New Page"
-- Step three: Give your page a relevant and descriptive title
+- Step two: Click the button that says "Edit"
+- Step three: Add an entry in one of the sections for your page, and title it similarly to the rest
 - Step four: Write accurate and helpful documentation about the topic you are writing about. (this part could be hard, depends on how good you ar att riting)
 
 # Scouting Pages
