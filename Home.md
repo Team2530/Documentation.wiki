@@ -9,6 +9,7 @@ Topics we have here:
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 
 Troubleshooting:
+- [Driver Station Dashboard](./DS-Dashboard-Setting)
 - [PCM Troubleshooting](./PCM-Troubleshooting)
 
 To be written:
