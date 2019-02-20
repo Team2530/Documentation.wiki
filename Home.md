@@ -6,7 +6,7 @@ Welcome to the Documentation wiki!
 
 Topics we have here:
 - [Phoenix Tuner Use](./Phoenix-Tuner-Use)
-- [Setup Raspberry Pi and Pixy2](https://github.com/Team2530/Documentation/wiki/Raspberry-Pi-and-Pixy-Docs)
+- [Setting up the Raspberry Pi and Pixy2Cam](./Raspberry-Pi-and-Pixy-Docs)
 - [Programming Reference Links](./Programming-Reference-Links)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 
