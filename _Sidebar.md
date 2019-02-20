@@ -3,8 +3,8 @@
 ### [Scouting Portal](./Scouting-Portal)
 ### [Formatting Quick Reference](https://help.github.com/articles/basic-writing-and-formatting-syntax/#headings)
 # Getting Started
-### Setting Up JAVA
+### [Setting Up JAVA]
 ### [Setting up VSCode](./Setting-up-vscode)
-### Setting Up Github
-### Setting Up Phoenix Lifeboat
-### Setting Up Raspbberry Pi and Pixy
+### [Setting Up Git](./Setting-up-Git)
+### [Setting Up Phoenix Lifeboat](./Phoenix-Tuner-Use)
+### [Setting Up Raspberry Pi and Pixy](./Raspberry-Pi-and-Pixy-Docs)
