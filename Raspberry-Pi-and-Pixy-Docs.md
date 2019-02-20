@@ -1,5 +1,13 @@
-Setting up the software for the Raspberry Pi is very straight forward. Instructions on how to do that can be found [here](https://wpilib.screenstepslive.com/s/currentCS/m/85074/l/1027241-using-the-raspberry-pi-for-frc).
+## Powering the Pixy and Pi
+### The Pi
+Plug the power cable into pins 4 and 6, with the red wire into 4 and the black wire into 6.
+![Raspberry Pi GPIO](https://www.bigmessowires.com/wp-content/uploads/2018/05/Raspberry-GPIO.jpg)
+### The Pixy
+Even simpler, this just takes the USB Micro-B & USB-A cable into one of the Pi's USB ports.
 
- Setting up the Pixy2 is a little more complicated. Instructions for installing pixymon on linux can be found [here](https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:installing_pixymon_on_linux). For MacOS X [here](https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:install_pixymon_on_mac), and for Windows click [here](https://github.com/charmedlabs/pixy2/raw/master/releases/pixymon_windows/pixymon_v2_windows-3.0.24.exe). This is a download link however. Just run the exe and you should be up and running in now time.
+## Software
+Setting up the software for the Raspberry Pi is very straightforward. Instructions on how to do that can be found [here](https://wpilib.screenstepslive.com/s/currentCS/m/85074/l/1027241-using-the-raspberry-pi-for-frc).
 
- Instructions for installing libpixyusb on linux can be found [here](https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:building_the_libpixyusb_example_on_linux). To build the python code examples, click [here](http://www.cmucam.org/projects/cmucam5/wiki/Building_libpixyusb_as_a_Python_module_on_Linux) for the tutorial.
+Setting up the Pixy2 is a little more complicated. Instructions for installing pixymon on linux can be found [here](https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:installing_pixymon_on_linux). For MacOS X [here](https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:install_pixymon_on_mac), and for Windows click [here](https://github.com/charmedlabs/pixy2/raw/master/releases/pixymon_windows/pixymon_v2_windows-3.0.24.exe). This is a download link however. Just run the exe and you should be up and running in no time.
+
+Instructions for installing libpixyusb on linux can be found [here](https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:building_the_libpixyusb_example_on_linux). To build the python code examples, click [here](http://www.cmucam.org/projects/cmucam5/wiki/Building_libpixyusb_as_a_Python_module_on_Linux) for the tutorial.
