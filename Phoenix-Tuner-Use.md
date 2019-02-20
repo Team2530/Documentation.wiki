@@ -1,6 +1,10 @@
 Phoenix Tuner is a pretty simple piece of software. It's mostly automatic.
 
-## Initial Setup
+## Initial Setup (Laptop)
+
+Download the latest Phoenix Framework from the confusingly named [website.](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources)
+
+## Initial Setup (Robot)
 
 1. Connect the laptop to the RoboRIO via a USB-A to USB-B cable. USB-A end goes in the laptop, USB-B in the RoboRIO.
 2. Launch Phoenix Tuner
