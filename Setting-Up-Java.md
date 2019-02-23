@@ -5,7 +5,7 @@ This one has a couple steps to it, you need both the JRE and JDK to program.
 
 - [First, download Java JRE](https://www.java.com/en/download/)
 
-- [Second, get the JRE.](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- [Second, get the JDK.](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 Pick the right version for your system. 
 
 Once both are installed, you should be good.
