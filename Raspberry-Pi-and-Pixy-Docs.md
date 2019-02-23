@@ -1,9 +1,15 @@
-## Powering the Pixy and Pi
-### The Pi
-Plug the power cable into pins 4 and 6, with the red wire into 4 and the black wire into 6. Make sure to give the Raspberry Pi at LEAST 2 amps at 5 volts. Anything lower, and you might experience unnatural behavior of the Pi and a possible unexpected shutdown. Also, make sure to NOT give it 12 volts through the pins as this will instantly burn out the Pi.
+## Setting up the Pi and Pixy2Cam
+### Powering The Pi
+Plug the power cable into pins 4 and 6, with the red wire into 4 and the black wire into 6. Make sure to give the Raspberry Pi at LEAST 2 amps at 5 volts. Anything lower, and you might experience unnatural behavior of the Pi and a possible unexpected shutdown. Also, make sure to NOT give it 12 volts through the pins as this will instantly burn out the Pi. 
 ![Raspberry Pi GPIO](https://www.bigmessowires.com/wp-content/uploads/2018/05/Raspberry-GPIO.jpg)
+
+### Enabling WiFi on the Pi
+First you need to head to open the file that holds the blaklist. Use ```sudo nano /etc/modprode.d/raspi-blacklist.conf```. Make sure your file system is set to read and write. For this use ```sudo mount -o rw, remount /```. After you have opened the file, comment out every line of code by typing a ```#``` at the beggining of every line. After that is done, use Ctrl+X to exit. When it asks, press ```y```, and press enter. After you are in the CLI, reboot the Pi by typing ```sudo reboot```
+
 ### The Pixy
 Even simpler, just take the USB Micro-B to USB-A cable that came bundled with the Pixy2Cam and plug it in to one of the USB ports on the Raspberry Pi.
+
+
 
 ## Software
 Setting up the software for the Raspberry Pi is very straightforward. Instructions on how to do that can be found [here](https://wpilib.screenstepslive.com/s/currentCS/m/85074/l/1027241-using-the-raspberry-pi-for-frc).
