@@ -1,6 +1,6 @@
 ## Powering the Pixy and Pi
 ### The Pi
-Plug the power cable into pins 4 and 6, with the red wire into 4 and the black wire into 6.
+Plug the power cable into pins 4 and 6, with the red wire into 4 and the black wire into 6. Make sure to give the Raspberry Pi at LEAST 2 amps at 5 volts. Anything lower, and you might experience unnatural behavior of the Pi and a possible unexpected shutdown. Also, make sure to NOT give it 12 volts through the pins as this will instantly burn out the Pi.
 ![Raspberry Pi GPIO](https://www.bigmessowires.com/wp-content/uploads/2018/05/Raspberry-GPIO.jpg)
 ### The Pixy
 Even simpler, this just takes the USB Micro-B & USB-A cable into one of the Pi's USB ports.
