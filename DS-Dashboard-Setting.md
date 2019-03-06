@@ -10,4 +10,4 @@ C:\Users\Public\Documents\FRC\FRC DS Data Storage.ini
 
 You can do the same with Shuffleboard (or any dashboard) as well, just point it at the proper .vbs file for the year.
 
-Once you change it, go into the driver station and set Dashboard to 'default'. The otyhers still probably won't work, but default is now shuffleboard or whatever you set it to.
+Once you change it, go into the driver station and set Dashboard to 'default'. The others still probably won't work, but default is now shuffleboard or whatever you set it to.
