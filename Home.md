@@ -1,10 +1,9 @@
 Welcome to the Documentation wiki!
 
 ### [Laptop Conduct Rules](./Laptop-Rules)
-#### [How to create documentation and scouting pages.](./How-to-create-pages)
+#### [How to create documentation.](./How-to-create-pages)
 
 Topics we have here:
-- [Example](./Example)
 - [Setting up Java](./Setting-Up-Java)
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up GitHub & GitKraken](./Setting-up-Git)
