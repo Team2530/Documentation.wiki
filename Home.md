@@ -1,7 +1,6 @@
 Welcome to the Documentation wiki!
 
-### [Scouting Portal](./Scouting-Portal)
-#### [Pit Checklist](./Pit-Checklist)
+### [Laptop Conduct Rules](./Laptop-Rules)
 #### [How to create documentation and scouting pages.](./How-to-create-pages)
 
 Topics we have here:
@@ -17,3 +16,7 @@ Topics we have here:
 Troubleshooting:
 - [Driver Station Dashboard](./DS-Dashboard-Setting)
 - [PCM Troubleshooting](./PCM-Troubleshooting)
+
+Deprecated Pages:
+- [Scouting Portal](./Scouting-Portal)
+- [Pit Checklist](./Pit-Checklist)
