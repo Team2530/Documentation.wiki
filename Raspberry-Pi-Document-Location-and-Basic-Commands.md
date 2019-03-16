@@ -1,0 +1,1 @@
+All the files that we use to run the program on the Pi is in the ```Documents``` folder. To get there, all you need to do is type ```cd Documents```. To run the program, just type ```sudo ./linefollow.py``` and the pi just does the rest, including pushing the data to the datatable.
