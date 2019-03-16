@@ -11,6 +11,7 @@ Topics we have here:
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 - [Setting up the Raspberry Pi and Pixy2Cam](./Raspberry-Pi-and-Pixy-Docs)
 - [Programming Reference Links](./Programming-Reference-Links)
+- [Raspberry Pi Document Location and Basic Commands](./Raspberry-Pi-Document-Location-and-Basic-Commands)
 
 Troubleshooting:
 - [Driver Station Dashboard](./DS-Dashboard-Setting)
