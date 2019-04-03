@@ -7,7 +7,7 @@ Plug in the jumper wires into pins 4 and 6, with the red wire into 4 and the bla
 First you need to edit the blacklist file. Use ```sudo nano /etc/modprode.d/raspi-blacklist.conf```. Make sure your file system is set to read and write. For this use ```sudo mount -o rw, remount /```. After you have opened the file, comment out every line of code by typing a ```#``` at the beginning of every line. After that is done, use Ctrl+X to exit. When it asks, press ```y```, and press enter. After you are in the CLI, reboot the Pi by typing ```sudo reboot```
 
 ### The Pixy
-Even simpler, just take the USB Micro-B to USB-A cable that came bundled with the Pixy2Cam and plug it in to one of the USB ports on the Raspberry Pi. 
+Even simpler, just take the USB Micro-B to USB-A cable that came bundled with the Pixy2Cam and plug it in to one of the USB ports on the Raspberry Pi. You will need to install some other software to make it actually have an image feed working and things like that which will be talked about later in this guide. 
 
 
 
