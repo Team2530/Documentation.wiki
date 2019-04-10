@@ -22,4 +22,5 @@ Deprecated Pages:
 - [Pit Checklist](./Pit-Checklist)
 
 Aftermath:
--[What we Have Learned From Camera and Object Recognition](./What-we-Have-Learned-From-Camera-and-Object-Recognition)
+
+- [What we Have Learned From Camera and Object Recognition](./What-we-Have-Learned-From-Camera-and-Object-Recognition)
