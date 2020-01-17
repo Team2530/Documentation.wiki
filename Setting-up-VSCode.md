@@ -1,5 +1,3 @@
-VSCode is the software that replaced Eclipse as the primary IDE for First in 2019. 
+Visual Studio Code (VSCode) is the software that replaced Eclipse as the primary IDE for FIRST in 2019. The WPILib version adds features to aid in development of FIRST robots. We use this software to write our robot code.
 
-In the 2018-19 season we switched to Java from C++, so probably follow the Java and Windows instructions.
-
-Follow the instructions here: https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027503-installing-c-and-java-development-tools-for-frc
+Follow [these instructions](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html) to install the WPILib version of VSCode.
