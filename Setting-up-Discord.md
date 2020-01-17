@@ -1,4 +1,4 @@
-Besides Edmodo and Google Groups, our software subteam uses a Discord server to communicate. It's important for all programming members to be in our Discord server because communication is important. Check it as often as you check Edmodo and Google Groups! (Which should be daily.)
+Besides Edmodo and Google Groups, our software subteam uses a Discord server to communicate. It's important for all programming members to be in our Discord server because communication is important. Check it as often as you check Edmodo and Google Groups! (Which should be daily!)
 When you finish the steps to join, you should see the initials "PT" in a square on the left side of the screen.
 
 ### Join using the web version
