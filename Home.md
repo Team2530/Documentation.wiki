@@ -7,6 +7,7 @@ Topics we have here:
 - [Setting up Java](./Setting-Up-Java)
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up GitHub & GitKraken](./Setting-up-Git)
+- [Setting up Discord](https://github.com/Team2530/Documentation/wiki/Setting-up-Discord)
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 - [Setting up the Raspberry Pi and Pixy2Cam](./Raspberry-Pi-and-Pixy-Docs)
