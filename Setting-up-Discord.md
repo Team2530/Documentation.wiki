@@ -1,4 +1,4 @@
-Communication is important, so it's important to be in our Discord server.
+Communication is important, so it's important to be in our Discord server. Check it as often as you check Edmodo and Google Groups!
 When you finish the steps to join, you should see the initials "PT" in a square on the left side of the screen.
 
 ### Join using the web version
