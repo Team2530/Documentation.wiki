@@ -36,3 +36,4 @@ When you're done and want to upload the code to GitHub:
 - Click the "View changes" button in the right panel of GitKraken, then click "Stage all changes."
 - Add a (helpful) title and description of the changes you made, then click "Stage files/changes to commit".
 - At this point, your "commit" is only saved on your computer. Make sure you click the Push button to upload your changes so that everyone can see them! (You'll see a little 2530 icon in the branch label if the commit is uploaded.)
+- If GitKraken alerts you of a merge conflict, STOP! Do not proceed or try to resolve the issue. Ask a lead for help.
