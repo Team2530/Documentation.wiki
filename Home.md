@@ -6,7 +6,7 @@ Welcome to the Documentation wiki!
 Topics we have here:
 - [Setting up Java](./Setting-Up-Java)
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
-- [Setting up GitHub & GitKraken](./Setting-up-Git)
+- [Setting up Git, GitHub, and GitKraken](./Setting-up-Git,-GitHub,-and-GitKraken)
 - [Setting up Discord](./Setting-up-Discord)
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
