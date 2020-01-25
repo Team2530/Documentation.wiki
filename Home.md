@@ -4,10 +4,10 @@ Welcome to the Documentation wiki!
 #### [How to create documentation.](./How-to-create-pages)
 
 Topics we have here:
+- [Setting up Discord](./Setting-up-Discord)
 - [Setting up Java](./Setting-Up-Java)
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up Git, GitHub, and GitKraken](./Setting-up-Git,-GitHub,-and-GitKraken)
-- [Setting up Discord](./Setting-up-Discord)
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 - [Setting up the Raspberry Pi and Pixy2Cam](./Raspberry-Pi-and-Pixy-Docs)
