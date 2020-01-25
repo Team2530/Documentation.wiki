@@ -1,7 +1,7 @@
 Git is a version-control system for code. GitHub is a cloud database for Git where we store our code and documentation. Everyone on the team can download, edit, and upload code here. To edit the code using VSCode, you need to set up GitKraken.
 
 ## Setting up Git
-- First, check to see if Git is already installed. In the File Explorer, go to Local Disk > Program Files and look for a folder named "Git". Also, VSCode should alert you if it doesn't detect Git.
+- First, check to see if Git is already installed. In the File Explorer, go to This PC > Local Disk > Program Files and look for a folder named "Git". Also, VSCode should alert you if it doesn't detect Git.
 - Go to [their website](https://git-scm.com/) and download the installer.
 - Run the installer. Leave everything at their default settings.
 
