@@ -11,9 +11,9 @@ Find out who has admin access to the team's GitHub and ask to join. You can't do
 While they get on that, you can set up GitKraken.
 
 ## Setting up GitKraken
-- Download it at [their website](https://www.gitkraken.com/).
-- Run the installer.
-- When the installation is finished, GitKraken will prompt you to sign in. Click "Sign in with Github." (Make sure you're actually signed in to GitHub first.)
+- If it's not already installed, download it at [their website](https://www.gitkraken.com/) and run the installer.
+- If there isn't a pop-up, go to File > Sign into a Different Account.
+- Click "Sign in with Github". (Make sure you're actually signed in to GitHub first.)
 - A webpage will open requesting access to your GitHub account. Click "Authenticate".
 - When the authentication is finished, the page will show a success message.
 
