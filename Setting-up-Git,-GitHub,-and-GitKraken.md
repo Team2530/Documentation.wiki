@@ -12,7 +12,7 @@ While they get on that, you can set up GitKraken.
 
 ## Setting up GitKraken
 - If it's not already installed, download it at [their website](https://www.gitkraken.com/) and run the installer.
-- If there isn't a pop-up, go to File > Sign into a Different Account.
+- If it is already installed, go to File > Sign into a Different Account.
 - Click "Sign in with Github". (Make sure you're actually signed in to GitHub first.)
 - A webpage will open requesting access to your GitHub account. Click "Authenticate".
 - When the authentication is finished, the page will show a success message.
