@@ -4,7 +4,7 @@
 
 # General topics:
 - [Setting up Discord](./Setting-up-Discord)
-- [How to use Trello](./How-to-use-Trello)
+- [How to Use Trello](./How-to-Use-Trello)
 
 # Programming topics:
 - [Laptop Conduct Rules](./Laptop-Rules)
