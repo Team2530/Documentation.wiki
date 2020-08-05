@@ -4,7 +4,7 @@ Our team uses Trello to keep track of, discuss, and stay on top of tasks. It's i
 Check that you've accomplished all of these, even if you're already using Trello!
 
 ### Join the team
-1. If you haven't already, create a Trello account at [trello.com](trello.com).
+1. If you haven't already, create a Trello account at [trello.com](https://trello.com).
 2. Ask a mentor to invite you to our Trello team.
 3. Check your email for an invite and click the big green button.
 
