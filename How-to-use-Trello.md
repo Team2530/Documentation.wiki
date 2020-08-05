@@ -1,6 +1,6 @@
 Our team uses Trello to keep track of, discuss, and stay on top of tasks. It's important for all members to regularly check the boards so that everyone knows what to do!
 
-## Essential steps
+# Essential steps
 Check that you've accomplished all of these, even if you're already using Trello!
 
 ### Join the team
@@ -24,7 +24,7 @@ This will allow you to be notified of new board activity via email and be availa
 
 You have access to all of the Team 2530 boards you've joined whenever you click the Boards button in the top-left corner and scroll to the bottom. You can also star these boards using the Star button on the upper-left corner of a board to pin them to the top of this list.
 
-## How to use Trello
+# How to use Trello
 Again, even if you already use Trello, read through this section to take advantage of all the features our team is using!
 
 ### Joining a task
