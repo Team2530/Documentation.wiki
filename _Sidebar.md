@@ -3,7 +3,7 @@
 ### [GitHub Text Formatting](https://help.github.com/articles/basic-writing-and-formatting-syntax/#headings)
 ## General
 ### [Setting Up Discord](./Setting-up-Discord)
-### [How to use Trello](./How-to-use-Trello)
+### [How to Use Trello](./How-to-Use-Trello)
 ## Programming
 ### [Laptop Conduct Rules](./Laptop-Rules)
 ### [Programming Reference Links](./Programming-Reference-Links)
