@@ -5,8 +5,7 @@ Check that you've accomplished all of these, even if you're already using Trello
 
 ### Join the team
 1. If you haven't already, create a Trello account at [trello.com](https://trello.com).
-2. Ask a mentor to invite you to our Trello team. (You can do this via our Discord server.)
-3. Check your email for an invite and click the big green button.
+2. Go to our Discord server and look for the Trello team invite link, or ask for it if you can't find it.
 
 Now you have access to all of the team's boards whenever you click the home button in the top-left corner. There's a main team board and boards for specific subteams.
 
@@ -45,6 +44,8 @@ You'll automatically begin "watching" the card, which will enable notifications 
 
 You can edit some aspects of the card very quickly by selecting the pencil icon when hovering over the card.
 
+If you're filling out a part request on the Parts Ordering board, don't click "+ Add another card", but click the "Create from template" button directly to the right of it and select "Part Request Template". You can then fill in the necessary information.
+
 ### Moving cards
 Whenever a task's progress advances, the card needs to be updated promptly to best communicate with your team members.
 1. To change the progress of a card, just drag it to its destination.
@@ -60,5 +61,4 @@ The calendar is board-specific and shows all of the upcoming tasks that are due 
 * Click on a day to expand that view. You can also add tasks from here if you feel like adding tasks chronologically by due date.
 * To switch weeks or months, use the arrows in the upper-left corner. To switch back to the current week, press the Today button.
 
-
-If you have any other questions about Trello, just send out a message on our Discord server. Many of us are highly experienced with Trello!
+### If you have any other questions about Trello, just send out a message on our Discord server. Many of us are highly experienced with it!
