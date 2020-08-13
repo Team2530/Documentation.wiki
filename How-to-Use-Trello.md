@@ -15,6 +15,11 @@ In a real-life collaboration, it's vital that team members are identifiable. It'
 2. You'll see a notice about your Atlassian account. Click the link that says "go to your Atlassian account".
 3. On the page that opens, scroll down to the "About me" section and change the **full name** to your first name and last name/initial. **Changing your public name has no effect in Trello!**
 
+It's also helpful to change your username (also known as your Trello handle) to something recognizable for when people mention you in comments and such. To do this:
+1. In the upper-right corner, click the circle with your username's initials. Click on "Profile and Visibility".
+2. Scroll down to the About section.
+3. Using the Username box, enter a username that includes your first name and last initial, at least. Note that your username won't be as recognizable as your nickname due to certain constraints imposed by Trello.
+
 ### Join your boards
 This will allow you to be notified of new board activity via email and be available for joining tasks.
 1. Open the Main Team Board.
