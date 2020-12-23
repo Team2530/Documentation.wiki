@@ -15,6 +15,9 @@
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up Git, GitHub, and GitKraken](./Setting-up-Git,-GitHub,-and-GitKraken)
 
+### Robot basics
+- [Getting started](./Getting-started)
+
 ### Using the RoboRIO and other devices
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
