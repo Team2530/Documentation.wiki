@@ -10,5 +10,4 @@
 ### [Setting Up Java](./Setting-Up-Java)
 ### [Setting up VSCode](./Setting-up-vscode)
 ### [Setting Up Git, Github, and GitKraken](./Setting-up-Git,-GitHub,-and-GitKraken)
-### [Setting Up Phoenix Lifeboat](./Phoenix-Tuner-Use)
-### [Setting Up Raspberry Pi and Pixy](./Raspberry-Pi-and-Pixy-Docs)
+### [Getting started](./Getting-started)
