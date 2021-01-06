@@ -1,4 +1,6 @@
-# Welcome to the Documentation wiki!
+# Welcome to the FRC Team 2530 Documentation!
+If you're joining the team, read the articles under **General topics**.  
+If you're looking to learn about FRC programming, read the articles under **Programming topics**.
 
 [How to create documentation](./How-to-create-pages)
 
