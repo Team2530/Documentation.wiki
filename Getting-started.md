@@ -1,5 +1,7 @@
 In this article, you will learn how to make edits to the robot's code and get the updated code onto the robot.
 
+# Editing code
+
 When you open the folder that you downloaded from GitHub and navigate to src > main > java > frc > robot, you'll see something like this:
 
 📁 commands  
@@ -66,3 +68,10 @@ You're not quite done yet! Commands don't just start doing things magically! The
 * Most of the robot's functionality is defined within _subsystems_, which are located in the `subsystems` folder.
 * To actually carry out this functionality, _commands_ are used, which are located in the `commands` folder.
 * Subsystems and commands should be declared in `RobotContainer.java`, but you can `import` and use them anywhere you need to. (Joystick/controller inputs, however, are located in `RobotContainer.java`.)
+
+# Sending code
+It's great to have some cool code, but it doesn't do any good just sitting on your computer. We want it running on the robot! Here are the steps to do that:
+1. In VSCode, select the input box at the top with the little WPILib logo in it.
+2. Type "Build Code" and select the option that appears. This makes a robot-ready version of the code for you.
+3. Ensure that the robot is on (if it's not, with permission, turn the robot on) and connect your computer to the RoboRIO's Wi-Fi network. It will say "No internet" -- that's supposed to happen, since you're connected directly to the robot, not the Internet.
+4. In the same input box, type "Deploy Code" and select the option that appears. This actually SENDS the code that you built in Step 2. Nothing will change if you forget this step!
