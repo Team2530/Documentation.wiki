@@ -1,5 +1,7 @@
 In this article, you will learn how to make edits to the robot's code and get the updated code onto the robot.
 
+You should have already followed the **Setting up** articles at this point. If not, [go back to Home](https://github.com/Team2530/Documentation/wiki/Home) and do those first.
+
 # Editing code
 
 When you open the folder that you downloaded from GitHub and navigate to src > main > java > frc > robot, you'll see something like this:
