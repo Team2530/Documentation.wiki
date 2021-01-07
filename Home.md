@@ -12,8 +12,7 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 - [Laptop Conduct Rules](./Laptop-Rules)
 - [Programming Reference Links](./Programming-Reference-Links)
 
-### Setting up
-- [Setting up Java](./Setting-Up-Java)
+### Installing programs
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up Git, GitHub, and GitKraken](./Setting-up-Git,-GitHub,-and-GitKraken)
 
