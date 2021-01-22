@@ -7,6 +7,9 @@ We have a couple different flavors of motor controllers. Make sure you know whic
 ## Programming the Talon SRX
 (someone who knows more about this than me should write this)
 
+## Programming the Talon SPX
+(someone who knows more about this than me should write this)
+
 ## Programming the Talon FX
 (someone who knows more about this than me should write this)
 
