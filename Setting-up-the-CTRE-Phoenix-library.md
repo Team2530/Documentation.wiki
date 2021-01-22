@@ -15,4 +15,6 @@ The next step is to actually install the library in VSCode. Since the library is
 5. Select **only** "CTRE-Phoenix" and click OK
 6. Once the installation is finished, you'll be prompted to build the robot code -- go ahead and confirm.
 
+***
+
 Learn how to program motors with the library in the [Programming motors](https://github.com/Team2530/Documentation/wiki/Programming-motors) article.
