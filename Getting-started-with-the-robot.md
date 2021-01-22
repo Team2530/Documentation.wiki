@@ -4,7 +4,7 @@ You should have already followed the **Installing programs** articles at this po
 
 ## Editing code
 
-Before editing, it's always a good idea to **pull** the latest version of the code from GitHub. Clicking the Pull button in GitKraken will download the latest version of the code to your computer. (If you already have it open in VSCode, any changes are reflected immediately.)
+Before editing, it's always a good idea to **pull** the latest version of the code from GitHub. Clicking the Pull button in your version control software will download the latest version of the code to your computer. (If you already have it open in VSCode, any changes are reflected immediately.)
 
 In VSCode, open the folder you saved the repo to -- hopefully you remember where that is! In the folder view, navigate to src > main > java > frc > robot. You'll see something like this:
 
@@ -26,21 +26,24 @@ You don't need to be familiar with all of this yet, but in case you're curious, 
 * _Libraries_ are like addons for Java, and they're stored in the `libraries` folder. You've already installed the CTRE Phoenix library, but that's actually a _vendor library_, so it won't show up in this folder. You probably won't need to touch this unless you're adding a new library.
 
 Don't get overwhelmed by all of this -- we're going to take it one step at a time in the following articles. To get started, let's hook up a command to a button in `RobotContainer.java`:
-1. 
-
+1. Do it (actual documentation forthcoming)
 
 ## Sending code
 It's great to have some cool code, but it doesn't do any good just sitting on your computer. We want everyone to be able to access it, but more importantly, we want it running on the robot!
 
-To push your code to the GitHub repository:
+### Pushing to GitHub
+To push your code to the GitHub repository using GitKraken:
 - Save (Ctrl + S) whatever you're working on in VSCode.
 - If you're working on something experimental, incomplete, or untested (or just want to save your progress so you can edit at home), make a new branch by clicking the Branch button. (To switch back to another branch, double-click the branch you want to switch to.)
 - Click the "View changes" button in the right panel of GitKraken, then click "Stage all changes."
 - Add a (helpful) title and description of the changes you made, then click "Stage files/changes to commit".
 - At this point, your "commit" is only saved on your computer. Make sure you click the Push button to upload your changes so that everyone can see them! (You'll see a little 2530 icon in the branch label if the commit is uploaded.)
-- If GitKraken alerts you of a merge conflict, STOP! Do not proceed or try to resolve the issue. Ask a lead for help.
+- If your software alerts you of a merge conflict, STOP! Do not proceed or try to resolve the issue. Ask a lead for help.
 
-Here are the steps to do that. (Note: the robot has to be physically in the same building as you for this to work.)
+If you're using a different program, the process is generally the same.
+
+### Deploying to the robot
+To deploy your code to the actual robot: (the robot has to be physically in the same building as you for this to work)
 1. In VSCode, select the input box at the top with the little WPILib logo in it.
 2. Type "Build Code" and select the option that appears. This makes a robot-ready version of the code for you.
 3. Ensure that the robot is on (if it's not, with permission, turn the robot on) and connect your computer to the RoboRIO's Wi-Fi network. It will say "No internet" -- that's supposed to happen, since you're connected directly to the robot, not the Internet.
