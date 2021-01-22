@@ -32,7 +32,6 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 - [Setting up the PixyCam2](./Setting-up-the-PixyCam2)
 - [Setting up the Raspberry Pi](./Setting-up-the-Raspberry-Pi)
 - [Raspberry Pi Document Location and Basic Commands](./Raspberry-Pi-Document-Location-and-Basic-Commands)
-- [What we Have Learned From Camera and Object Recognition](./What-we-Have-Learned-From-Camera-and-Object-Recognition)
 
 ### Troubleshooting
 - [Driver Station Dashboard](./DS-Dashboard-Setting)
