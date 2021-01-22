@@ -7,5 +7,4 @@
 ## Programming
 ### [Laptop Conduct Rules](./Laptop-Rules)
 ### [Programming Reference Links](./Programming-Reference-Links)
-### [Setting up Git, Github, and GitKraken](./Setting-up-Git,-GitHub,-and-GitKraken)
 ### [Getting started with the robot](./Getting-started-with-the-robot)
