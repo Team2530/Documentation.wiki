@@ -14,7 +14,7 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 
 ### Installing programs
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
-- [Setting up Git, GitHub, and GitKraken](./Setting-up-Git,-GitHub,-and-GitKraken)
+- [Setting up version control](./Setting-up-version-control)
 - [Setting up CTRE Phoenix Framework](./Setting-up-CTRE-Phoenix-Framework)
 
 ### Programming basics
