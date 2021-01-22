@@ -29,7 +29,7 @@ Subsystems are where functions are created and defined. They're organized by the
 
 ### To add functions to a subsystem:
 1. Open your subsystem's file.
-2. Go to the very bottom of the file and hit enter a couple of times. Then add a new function:
+2. Go to the very bottom of the file (just before the last bracket) and hit enter a couple of times. Then add a new function:
 * Type `public`. This will allow the function to be used outside of the subsystem file.
 * Type `void` if the function won't return a value. Otherwise, enter the data type you want the function to return.
 * Type your function's name, then immediately afterwards, type a set of parentheses. `()`
