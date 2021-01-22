@@ -15,13 +15,16 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 ### Installing programs
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up Git, GitHub, and GitKraken](./Setting-up-Git,-GitHub,-and-GitKraken)
+- [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 
 ### Programming basics
 - [Learning Java](./Learning-Java)
 - [Getting started with the robot](./Getting-started-with-the-robot)
 
-### Using the RoboRIO and other devices
-- [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
+### Device programming
+- [Programming motors](./Programming-motors)
+
+### Hardware usage
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 - [Setting up the Raspberry Pi and Pixy2Cam](./Raspberry-Pi-and-Pixy-Docs)
 - [Raspberry Pi Document Location and Basic Commands](./Raspberry-Pi-Document-Location-and-Basic-Commands)
