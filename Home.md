@@ -24,7 +24,7 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 ### Device programming
 - [Programming motors](./Programming-motors)
 
-### Hardware usage
+### Hardware usage/maintenance
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 - [Setting up the Raspberry Pi and Pixy2Cam](./Raspberry-Pi-and-Pixy-Docs)
