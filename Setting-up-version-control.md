@@ -1,7 +1,7 @@
 We use version control software to manage and store our robot code. GitHub is a cloud version control system where we store our code and documentation. Everyone on the team can download, edit, and upload code here. It's indescribably helpful to also have companion software on your computer, which downloads and uploads code automatically to make editing with VSCode more convenient.
 
 ## Setting up GitHub
-Before you begin, create a [GitHub](github.com) account. Use whatever email or name, it really doesn't matter too much. Just keep it school-appropriate.
+Before you begin, create a [GitHub](https://github.com) account. Use whatever email or name, it really doesn't matter too much. Just keep it school-appropriate.
 
 Find out who has admin access to the team's GitHub and ask to join. You can't do anything programming-related without being a part of the [Team2530 Organization.](https://www.github.com/Team2530) You need to be a part of it to edit code or make documentation.
 
