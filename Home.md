@@ -20,6 +20,8 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 ### Programming basics
 - [Learning Java](./Learning-Java)
 - [Getting started with the robot](./Getting-started-with-the-robot)
+- [Subsystems](./Subsystems)
+- [Commands](./Commands)
 
 ### Device programming
 - [Programming motors](./Programming-motors)
