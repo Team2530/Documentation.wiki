@@ -1,8 +1,6 @@
 Phoenix Tuner is a pretty simple piece of software. It's mostly automatic.
 
-## Initial Setup (Laptop)
-
-Download the latest Phoenix Framework from the confusingly named [website.](http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources)
+You'll need to [install the CTRE Phoenix Framework](https://github.com/Team2530/Documentation/wiki/Setting-up-CTRE-Phoenix-Framework) to get Phoenix Tuner.
 
 ## Initial Setup (Robot)
 
