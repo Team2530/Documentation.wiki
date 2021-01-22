@@ -15,7 +15,7 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 ### Installing programs
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up version control](./Setting-up-version-control)
-- [Setting up CTRE Phoenix Framework](./Setting-up-CTRE-Phoenix-Framework)
+- [Setting up the CTRE Phoenix library](./Setting-up-the-CTRE-Phoenix-library)
 
 ### Programming basics
 - [Learning Java](./Learning-Java)
