@@ -26,7 +26,11 @@ You don't need to be familiar with all of this yet, but in case you're curious, 
 * _Libraries_ are like addons for Java, and they're stored in the `libraries` folder. You've already installed the CTRE Phoenix library, but that's actually a _vendor library_, so it won't show up in this folder. You probably won't need to touch this unless you're adding a new library.
 
 Don't get overwhelmed by all of this -- we're going to take it one step at a time in the following articles. To get started, let's hook up a command to a button in `RobotContainer.java`:
-1. Do it (actual documentation forthcoming)
+1. Open the `RobotContainer.java` file in VSCode.
+2. Scroll down to the "Joysticks and Buttons" section -- we're going to add a new button.
+3. At the bottom of the "Joystick buttons" area, type `private final JoystickButton Button999 = new JoystickButton(stick1, 999);`. This creates a new button object -- if there were a button with the ID "999" on the joystick, this object would be used to detect its presses.
+4. Scroll down to the line that has `private void configureButtonBindings()` in it -- we're going to hook up an example command to the button.
+5. Inside the curly brackets, there are a bunch of lines that start with "Button". Create a new line below these and type `Button999.whenPressed(new ExampleCommand(ExampleSubsystem));`. Since this is just practice, this code won't do anything, but it's the same structure used when actually adding a real button. You'll learn more about this in the following articles.
 
 ## Sending code
 It's great to have some cool code, but it doesn't do any good just sitting on your computer. We want everyone to be able to access it, but more importantly, we want it running on the robot!
@@ -34,11 +38,11 @@ It's great to have some cool code, but it doesn't do any good just sitting on yo
 ### Pushing to GitHub
 To push your code to the GitHub repository using GitKraken:
 - Save (Ctrl + S) whatever you're working on in VSCode.
-- If you're working on something experimental, incomplete, or untested (or just want to save your progress so you can edit at home), make a new branch by clicking the Branch button. (To switch back to another branch, double-click the branch you want to switch to.)
+- Whenever you work on something experimental, incomplete, or untested (or just want to save your progress so you can edit at home), you'll make a new branch by clicking the Branch button. Since what we're doing is just practice, do this now. (To switch back to another branch, double-click the branch you want to switch to.)
 - Click the "View changes" button in the right panel of GitKraken, then click "Stage all changes."
 - Add a (helpful) title and description of the changes you made, then click "Stage files/changes to commit".
 - At this point, your "commit" is only saved on your computer. Make sure you click the Push button to upload your changes so that everyone can see them! (You'll see a little 2530 icon in the branch label if the commit is uploaded.)
-- If your software alerts you of a merge conflict, STOP! Do not proceed or try to resolve the issue. Ask a lead for help.
+- This shouldn't happen with this tutorial since you're not merging any branches, but if your software ever alerts you of a merge conflict, STOP! Do not proceed or try to resolve the issue. Ask a lead for help.
 
 If you're using a different program, the process is generally the same.
 
