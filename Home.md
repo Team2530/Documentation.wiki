@@ -29,7 +29,8 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 ### Hardware usage/maintenance
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
-- [Setting up the Raspberry Pi and Pixy2Cam](./Raspberry-Pi-and-Pixy-Docs)
+- [Setting up the PixyCam2](./Setting-up-the-PixyCam2)
+- [Setting up the Raspberry Pi](./Setting-up-the-Raspberry-Pi)
 - [Raspberry Pi Document Location and Basic Commands](./Raspberry-Pi-Document-Location-and-Basic-Commands)
 - [What we Have Learned From Camera and Object Recognition](./What-we-Have-Learned-From-Camera-and-Object-Recognition)
 
