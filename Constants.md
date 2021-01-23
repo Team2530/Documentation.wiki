@@ -17,7 +17,7 @@ This is also pretty simple.
 2. In the imports area, type `import frc.robot.Constants.NAME;`, where `NAME` is the name of the constant.
 3. Whenever you need the constant's value, simply type the constant's name.
 
-Alternatively, you can just import all of the constants right away by typing `import frc.robot.Constants`. Then, just type `Constants.NAME` (where `NAME` is the name of the constant) when you need a constant's value. Whether or not you do this is up to personal preference.
+Alternatively, you can just import all of the constants right away by typing `import frc.robot.Constants`. Then, just type `Constants.` before typing your constant's name. Whether or not you do this is up to personal preference.
 
 ***
 
