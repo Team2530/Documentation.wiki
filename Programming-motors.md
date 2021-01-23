@@ -9,20 +9,20 @@ We have a couple different flavors of motor controllers. Make sure you know whic
 ## Programming the Talon SRX
 [Full documentation here](http://www.ctr-electronics.com/downloads/api/cpp/html/classctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_w_p_i___talon_s_r_x.html)
 
-Start by doing `import com.ctre.phoenix.motorcontrol.can.WPI_TalonSRX;`, then define the motor controller by typing `private static WPI_TalonSRX MOTORNAME = new WPI_TalonSRX(PORT);`, where `MOTORNAME` is what you want to name the motor and `PORT` is the port that the motor is connected to. (For `PORT`, it's best to store this value as a constant.)
+Start by doing `import com.ctre.phoenix.motorcontrol.can.WPI_TalonSRX;`, then define the motor controller by typing `private static WPI_TalonSRX MOTORNAME = new WPI_TalonSRX(PORT);` at the top of the subsystem's class, where `MOTORNAME` is what you want to name the motor and `PORT` is the port that the motor is connected to. (For `PORT`, it's best to store this value as a constant.)
 
 Set the speed of the motor by using `MOTORNAME.set(SPEED)`, where `NAME` is the name of the motor and `SPEED` is a double-type value between -1 and 1.
 
 ## Programming the Talon FX
 [Full documentation here](http://www.ctr-electronics.com/downloads/api/cpp/html/classctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_w_p_i___talon_f_x.html)
 
-Start by doing `import com.ctre.phoenix.motorcontrol.can.WPI_VictorFX;`, then define the motor controller by typing `private static WPI_VictorFX MOTORNAME = new WPI_VictorFX(PORT);`, where `MOTORNAME` is what you want to name the motor and `PORT` is the port that the motor is connected to. (For `PORT`, it's best to store this value as a constant.)
+Start by doing `import com.ctre.phoenix.motorcontrol.can.WPI_VictorFX;`, then define the motor controller by typing `private static WPI_VictorFX MOTORNAME = new WPI_VictorFX(PORT);` at the top of the subsystem's class, where `MOTORNAME` is what you want to name the motor and `PORT` is the port that the motor is connected to. (For `PORT`, it's best to store this value as a constant.)
 
 Set the speed of the motor by using `MOTORNAME.set(SPEED)`, where `NAME` is the name of the motor and `SPEED` is a double-type value between -1 and 1.
 
 ## Programming the Victor SPX
 [Full documentation here](http://www.ctr-electronics.com/downloads/api/cpp/html/classctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_w_p_i___victor_s_p_x.html)
 
-Start by doing `import com.ctre.phoenix.motorcontrol.can.WPI_VictorSPX;`, then define the motor controller by typing `private static WPI_VictorSPX MOTORNAME = new WPI_VictorSPX(PORT);`, where `MOTORNAME` is what you want to name the motor and `PORT` is the port that the motor is connected to. (For `PORT`, it's best to store this value as a constant.)
+Start by doing `import com.ctre.phoenix.motorcontrol.can.WPI_VictorSPX;`, then define the motor controller by typing `private static WPI_VictorSPX MOTORNAME = new WPI_VictorSPX(PORT);` at the top of the subsystem's class, where `MOTORNAME` is what you want to name the motor and `PORT` is the port that the motor is connected to. (For `PORT`, it's best to store this value as a constant.)
 
 Set the speed of the motor by using `MOTORNAME.set(SPEED)`, where `NAME` is the name of the motor and `SPEED` is a double-type value between -1 and 1.
