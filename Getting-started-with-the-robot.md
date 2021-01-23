@@ -40,7 +40,7 @@ To push your code to the GitHub repository using GitKraken:
 - Save (Ctrl + S) whatever you're working on in VSCode.
 - Whenever you work on something experimental, incomplete, or untested (or just want to save your progress so you can edit at home), you'll make a new branch by clicking the Branch button. Since what we're doing is just practice, do this now. (To switch back to another branch, double-click the branch you want to switch to.)
 - Click the "View changes" button in the right panel of GitKraken, then click "Stage all changes."
-- Add a (helpful) summary of the changes you made in the commit message, then click "Stage files/changes to commit".
+- Add a (helpful) summary of the changes you made in the commit message, then click the "Commit changes" button.
 - At this point, your "commit" is only saved on your computer. Make sure you click the Push button to upload your changes so that everyone can see them! (You'll see a little 2530 icon in the branch label if the commit is uploaded.)
 - This shouldn't happen with this tutorial since you're not merging any branches, but if your software ever alerts you of a merge conflict, STOP! Do not proceed or try to resolve the issue. Ask a lead for help.
 
