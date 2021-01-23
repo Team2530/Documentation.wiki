@@ -52,3 +52,7 @@ To deploy your code to the actual robot: (the robot has to be physically in the 
 2. Type "Build Code" and select the option that appears. This makes a robot-ready version of the code for you.
 3. Ensure that the robot is on (if it's not, with permission, turn the robot on) and connect your computer to the RoboRIO's Wi-Fi network. It will say "No internet" -- that's supposed to happen, since you're connected directly to the robot, not the Internet.
 4. In the same input box, type "Deploy Code" and select the option that appears. This actually SENDS the code that you built in Step 2. Nothing will change if you forget this step!
+
+***
+
+If you've finished this article, great work! The next step is to go more in-depth with [subsystems](https://github.com/Team2530/Documentation/wiki/Subsystems).
