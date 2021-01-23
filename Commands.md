@@ -23,3 +23,7 @@ You're not quite done yet! Commands don't just start doing things magically! The
 * If you're running the command in `RobotContainer.java`, you don't need to `import` the command, as it's already hooked up to do that. If you're running it somewhere else, beneath the other `import`s, type `import frc.robot.commands.NAME;`, where NAME is the name of the command.
 * A common scenario is hooking up your command to a joystick button. To do this, open `RobotContainer.java` (no need to `import`) and scroll down to the `configureButtonBindings()` area. Figure out what button you want to link to (Google the controller if you're not sure), then type that button's name. If you want the command to run only once, type `.whenPressed();` -- otherwise, type `.whileHeld();`. Type Step 2 inside the parentheses.
 2. Type `new NAME()`, where NAME is the command's file name.
+
+***
+
+If you've made it this far, you've learned almost all the basics of FRC programming! The final step before putting it into practice is learning more about [constants](https://github.com/Team2530/Documentation/wiki/Constants).
