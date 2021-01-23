@@ -22,6 +22,7 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 - [Getting started with the robot](./Getting-started-with-the-robot)
 - [Subsystems](./Subsystems)
 - [Commands](./Commands)
+- [Constants](./Constants)
 
 ### Device programming
 - [Programming motors](./Programming-motors)
