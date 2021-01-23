@@ -9,7 +9,7 @@ Commands are where the functions created in the subsystems are actually run. The
 6. Below the other command declarations, type `private final NAME VARNAME = new NAME();`, where NAME is the file name you gave your command and VARNAME is a new name to reference in code. If applicable, add any required parameters in the parentheses.
 
 ### To add subsystem functions to a command:
-1. You're going to need to `import` your subsystem functions before you can call them. Beneath the other `import`s, type `import frc.robot.subsystems.NAME;`, where NAME is the file name of your subsystem.
+1. You're going to need to `import` your subsystem functions before you can call them. In the command file, beneath the other `import`s, type `import frc.robot.subsystems.NAME;`, where NAME is the file name of your subsystem.
 2. Now just call the functions from your subsystems inside the proper area of the command file.
 * To call a function, type `NAME(PARAMETERS);`, where NAME is the function name and PARAMETERS are the inputs you defined the function to need.
 * The `initialize()` area will only run once -- when the command is called.
