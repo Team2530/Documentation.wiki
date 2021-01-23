@@ -3,7 +3,7 @@ Subsystems are where functions are created and defined. They're organized by the
 ### To create a new subsystem:
 1. Right-click on the `subsystems` folder.
 2. Go to the bottom of the context menu that appears and select "Create a new class/command".
-3. In the input box that appears at the top, type/click `Subsystem`.
+3. In the input box that appears at the top, type/click `Subsystem (New)`.
 4. Give it a relevant name.
 5. Open `RobotContainer.java` and scroll down to where it says `// --- Subsystems --- \\`.
 6. Below the other subsystem declarations, type `private final NAME VARNAME = new NAME();`, where NAME is the file name you gave your subsystem and VARNAME is a new name to reference in code. If applicable, add any required parameters in the parentheses.
