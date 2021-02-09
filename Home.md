@@ -26,7 +26,7 @@ If you're looking to learn about FRC programming, read the articles under **Prog
 
 ### Device programming
 - [Programming motors](./Programming-motors)
-- [Joysticks/controllers](./Joysticks-controllers)
+- [Joysticks and buttons](./Joysticks-and-buttons)
 
 ### Hardware usage/maintenance
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
