@@ -20,6 +20,8 @@ Start by doing `import com.ctre.phoenix.motorcontrol.can.WPI_VictorFX;`, then de
 
 Set the speed of the motor by using `MOTORNAME.set(SPEED)`, where `NAME` is the name of the motor and `SPEED` is a double-type value between -1 and 1.
 
+If you need to rotate the motor a specific amount, use `setSelectedSensorPosition(getSelectedSensorPosition() + (ANGLE / 360 * Constants.ENCODER_TICKS_PER_REVOLUTION), 0, TIMEOUT);` where `ANGLE` is the amount of degrees to turn the motor and `TIMEOUT` is the number of milliseconds for stall detection. You can use this with a try-catch to detect if it takes longer than this, as it will throw an error.
+
 ## Programming the Victor SPX
 [Full documentation here](http://www.ctr-electronics.com/downloads/api/cpp/html/classctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_w_p_i___victor_s_p_x.html)
 
