@@ -1,10 +1,6 @@
-# Quick Links
+## Quick Links
 ### [Home](./Home)
-### [GitHub Text Formatting](https://help.github.com/articles/basic-writing-and-formatting-syntax/#headings)
-## General
 ### [Setting up Discord](./Setting-up-Discord)
-### [How to use Trello](./How-to-Use-Trello)
-## Programming
-### [Laptop Conduct Rules](./Laptop-Rules)
-### [Programming Reference Links](./Programming-Reference-Links)
+### [Setting up Trello](./How-to-Use-Trello)
 ### [Getting started with the robot](./Getting-started-with-the-robot)
+### [Reference links](./Programming-Reference-Links)
