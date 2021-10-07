@@ -4,9 +4,9 @@ When you finish the steps to join, you should see a logo with a sword on the lef
 
 ### Join using the web version
 1. Go to [Discord](https://discordapp.com) and sign in or create an account.
-2. Ask a team member for a link or code to join the server.
+2. Ask a team member or mentor for a link or code to join the server.
 
 ### Join using the desktop version
 1. Open Discord on your computer and sign in or create an account.
-2. Click the + button on the left side of the screen. A pop-up will appear saying, "Oh, another server huh?"
-3. Click "Join a server" and ask a team member for a code to join the server.
+2. Click the + button on the left side of the screen. At the bottom of the popup that appears, click "Join a server."
+3. Ask a team member or mentor for a code to join the server.
