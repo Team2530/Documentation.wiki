@@ -1,4 +1,7 @@
 # Welcome to the FRC Team 2530 Documentation!
+
+<img src="https://frcteam2530.org/assets/images/logo.svg" height=200px>
+
 ## If you're new to the team, you'll first need to set up [Discord](./Setting-up-Discord) and [Trello](./How-to-Use-Trello).
 
 ## Looking to learn about FRC programming? Awesome!
