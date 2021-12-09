@@ -25,7 +25,7 @@ You're not quite done yet! Commands don't just start doing things magically! The
 2. Type `new NAME()`, where `NAME` is the command's file name.
 
 ### About instant commands
-If you only need to do a simple task (such as running a single function when a button is pressed) you don't have to go through the process of setting up an actual command. You can instead directly call those functions from the subsystem. Instead of typing `new NAME()`, type `new InstantCommand(VARNAME::FUNCNAME, VARNAME)` where `VARNAME` is the name of the subsystem's **variable** and `FUNCNAME` is the name of the function in the subsystem you want to run. Note that when using an instant command, you can't add parameters, and the function will run one time and then stop -- if you need more complex usage, you need to use a regular command.
+If you only need to do a simple task (such as running a single function when a button is pressed) you don't have to go through the process of setting up an actual command. You can instead directly call those functions from the subsystem. Instead of typing `new NAME()`, type `() -> VARNAME.FUNCNAME()`, where `VARNAME` is the name of the subsystem's **variable** and `FUNCNAME` is the name of the function in the subsystem you want to run. If you want to pass parameters, you have to put them inside the first set of parentheses.
 
 ***
 
