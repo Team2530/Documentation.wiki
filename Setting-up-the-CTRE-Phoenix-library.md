@@ -7,13 +7,19 @@ Make sure that you have administrator privileges on your computer before startin
 3. Close the installer when it's finished installing.
 
 ## VSCode installation
-The next step is to actually install the library in VSCode. Since the library isn't actually part of the code, you'll have to do this once per installation of VSCode.
+To make sure that everything is up and running, check if the vendor library is installed:
 1. Open any file in VSCode.
 2. Click on the WPILib icon in the upper-right corner.
 3. Type "Manage Vendor Libraries" and select the option that appears.
-4. Select "Install new libraries (offline)".
-5. Select **only** "CTRE-Phoenix" and click OK
-6. Once the installation is finished, you'll be prompted to build the robot code -- go ahead and confirm.
+4. Select "Manage current libraries".
+5. Check to see that "CTRE-Phoenix" is in the list. If it is, you can click outside of the prompt to close it.
+
+If, for whatever reason, you don't see "CTRE-Phoenix" in the list, then you'll need to add the vendor library to the code.
+1. If you still have the prompt open, click outside of it to close it.
+2. Open "Manage Vendor Libraries" again.
+3. Select "Install new libraries (offline)".
+4. Select **only** "CTRE-Phoenix" and click OK.
+5. Once the installation is finished, you'll be prompted to build the robot code -- go ahead and confirm.
 
 ***
 
