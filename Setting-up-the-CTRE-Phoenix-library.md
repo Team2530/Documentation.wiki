@@ -14,12 +14,7 @@ To make sure that everything is up and running, check if the vendor library is i
 4. Select "Manage current libraries".
 5. Check to see that "CTRE-Phoenix" is in the list. If it is, you can click outside of the prompt to close it.
 
-If, for whatever reason, you don't see "CTRE-Phoenix" in the list, then you'll need to add the vendor library to the code.
-1. If you still have the prompt open, click outside of it to close it.
-2. Open "Manage Vendor Libraries" again.
-3. Select "Install new libraries (offline)".
-4. Select **only** "CTRE-Phoenix" and click OK.
-5. Once the installation is finished, you'll be prompted to build the robot code -- go ahead and confirm.
+If, for whatever reason, you don't see "CTRE-Phoenix" in the list, first make sure that the robot has been [set up for the season](./Setting-up-for-a-new-season).
 
 ***
 
