@@ -42,4 +42,5 @@ Other teams don't need to read these.
 
 ***
 
+[Couldn't find what you were looking for?](./What-to-do-in-a-panic-situation)
 [How to create documentation](./How-to-create-pages)
