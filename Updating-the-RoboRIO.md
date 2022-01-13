@@ -8,4 +8,4 @@ After launching, the roboRIO Imaging Tool will scan for available roboRIOs and i
 - Format Target - This option is used when you want to load a new image on the roboRIO (or reflash the existing image). This is the most common option.
 - Update Firmware - This option is used to update the roboRIO firmware.
 
-For pictures (and basically the same steps), go to [this WPI instructions page](https://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/1009233-imaging-your-roborio)
+For pictures (and basically the same steps), go to [this WPI instructions page](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/imaging-your-roborio.html)
