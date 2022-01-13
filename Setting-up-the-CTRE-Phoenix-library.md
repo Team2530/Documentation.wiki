@@ -1,6 +1,7 @@
 The CTRE Phoenix library is required to program our CTRE motors. In this article, we'll focus on the library, but the installer also comes with Phoenix Tuner, which is explained [here](https://github.com/Team2530/Documentation/wiki/Phoenix-Tuner-Use).
 
 ## Computer installation
+CTRE Phoenix Framework only supports Windows, macOS, and Linux. If you're using a Chromebook or another device, you can still edit code, but you won't be able to build and deploy to the robot.
 Make sure that you have administrator privileges on your computer before starting.
 1. Download the latest release of the **CTRE Phoenix Framework** from [this page](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases).
 2. Run the installer that you downloaded. Make sure that the C++/Java option is selected -- you don't need to worry about the other options.
