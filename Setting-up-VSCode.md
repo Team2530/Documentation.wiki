@@ -17,3 +17,5 @@ If you don't have access to a computer at home that runs Windows, macOS, or Linu
 1. Open the repository you want to edit on github.com.
 2. Press the `.` (period) key on your keyboard.
 3. Once the web editor has loaded, create a bookmark so you can quickly access it later.
+
+This editor auto-saves your changes to your browser, so you don't need to worry about needing to commit or losing your changes when you close the tab or shut the lid on your Chromebook.
