@@ -1,1 +1,1 @@
-[Click here to go back Home.](./Home)
+[Click here to go back Home.](./Home) | [Couldn't find what you were looking for?](./What-to-do-in-a-panic-situation) | [How to create documentation](./How-to-create-pages)
