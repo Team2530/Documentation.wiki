@@ -13,7 +13,7 @@ Once you're done with that, we recommend that you install the Better Comments ex
 ***
 
 ## Using the web version for Chromebooks or other devices (not recommended)
-If you don't have access to a computer at home that runs Windows, macOS, or Linux, you can use the web version of VS Code integrated with GitHub. We generally don't recommend this since you won't have any autocomplete functionality, error reporting, or library support, and you won't be able to build and deploy to the robot.
+If you don't have access to a computer at home that runs Windows, macOS, or Linux, you can use the web version of VS Code integrated with GitHub. We generally don't recommend this since you won't have any autocomplete functionality, error reporting, or library support, and you won't be able to build and deploy to the robot. However, it's an effective way to get some programming done if you only have access to a Chromebook.
 1. Open the repository you want to edit on github.com.
 2. Press the `.` (period) key on your keyboard.
 3. Once the web editor has loaded, create a bookmark so you can quickly access it later.
