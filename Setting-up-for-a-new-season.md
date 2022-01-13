@@ -1,7 +1,7 @@
 WPILib releases a new major version of their software every season, and it's important to update our software and migrate to the corresponding year's project after kickoff to avoid various issues.
 
 ## Update WPILib
-**This needs to be done on ALL computers to avoid compatibility issues.**
+**This needs to be done on ALL computers (except Chromebooks) to avoid compatibility issues.**
 
 Follow the instructions on [this page](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) to install the latest version of WPILib. Make sure to select the "Everything" mode, "Install for this User," and "Download for this computer only" (or whatever equivalent/similar options appear in future installers.)
 
