@@ -19,6 +19,7 @@ Other teams don't need to read these.
 
 ### Programming basics
 - [Learning Java](./Learning-Java)
+- [Style guide](./Style-guide)
 - [Getting started with the robot](./Getting-started-with-the-robot)
 - [Subsystems](./Subsystems)
 - [Commands](./Commands)
