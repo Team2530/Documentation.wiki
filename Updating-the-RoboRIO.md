@@ -1,4 +1,4 @@
-For pictures (and basically the same steps), go to [this WPI instructions page](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/imaging-your-roborio.html)
+For pictures (and basically the same steps), go to [this WPI instructions page.](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/imaging-your-roborio.html)
 
 1. Locate your local friendly USB-A to USB-B cable. 
 2. Connect the USB-A end to a laptop with the latest RoboRIO Imaging software.
