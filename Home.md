@@ -12,7 +12,8 @@
 - [Setting up version control](./Setting-up-version-control)
 - [Setting up the CTRE Phoenix library](./Setting-up-the-CTRE-Phoenix-library)
 - [Setting up the navX library](./Setting-up-the-navX-library)
-- [Setting up for a new season](./Setting-up-for-a-new-season)
+- [Setting up FRC Driver Station](./Setting-up-FRC-Driver-Station) (not required)
+- [Setting up for a new season](./Setting-up-for-a-new-season) (only after kickoff)
 
 ### Programming basics
 - [Learning Java](./Learning-Java)
