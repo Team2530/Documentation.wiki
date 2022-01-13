@@ -10,6 +10,7 @@
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up version control](./Setting-up-version-control)
 - [Setting up the CTRE Phoenix library](./Setting-up-the-CTRE-Phoenix-library)
+- [Setting up the navX library](./Setting-up-the-navX-library)
 
 ### Programming basics
 - [Learning Java](./Learning-Java)
