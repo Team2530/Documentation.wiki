@@ -2,7 +2,9 @@
 
 <img src="https://frcteam2530.org/assets/images/logo.svg" height=200px>
 
-### Looking to learn about FRC programming? Great! If you're new to the team, please read these first:
+### Looking to learn about FRC programming? Great!
+If you're new to our team, please read these first.
+Other teams don't need to read these.
 - [Laptop Conduct Rules](./Laptop-Rules)
 - [Setting up Discord](./Setting-up-Discord)
 - [Setting up Trello](./How-to-Use-Trello)
