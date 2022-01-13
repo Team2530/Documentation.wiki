@@ -21,6 +21,7 @@ You'll need to [install the CTRE Phoenix Framework](https://github.com/Team2530/
   - Interpret the cause, then press Blink at the bottom to clear it
 
 - Another use of Phoenix Tuner is updating the firmware of the PDP, PCM, and motor controllers. 
+  - [Download the latest version of the firmware.](https://store.ctr-electronics.com/talon-srx/#product_tabs_technical_resources)
   - On the Can Device page, the bottom has a section for upgrading the firmware.
   - All you have to do is select the CAN device you wish to upgrade
   - Select the firmware file using the [...] box
