@@ -1,11 +1,8 @@
-# Welcome to the FRC Team 2530 Documentation!
+# Welcome to the FRC Team 2530 Programming Documentation!
 
 <img src="https://frcteam2530.org/assets/images/logo.svg" height=200px>
 
-## If you're new to the team, you'll first need to set up  and .
-
-## Looking to learn about FRC programming? Awesome!
-### Please read these first:
+### Looking to learn about FRC programming? Great! If you're new to the team, please read these first:
 - [Laptop Conduct Rules](./Laptop-Rules)
 - [Setting up Discord](./Setting-up-Discord)
 - [Setting up Trello](./How-to-Use-Trello)
