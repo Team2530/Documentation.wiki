@@ -2,15 +2,20 @@
 
 <img src="https://frcteam2530.org/assets/images/logo.svg" height=200px>
 
-## If you're new to the team, you'll first need to set up [Discord](./Setting-up-Discord) and [Trello](./How-to-Use-Trello).
+## If you're new to the team, you'll first need to set up  and .
 
 ## Looking to learn about FRC programming? Awesome!
 ### Please read these first:
 - [Laptop Conduct Rules](./Laptop-Rules)
+- [Setting up Discord](./Setting-up-Discord)
+- [Setting up Trello](./How-to-Use-Trello)
+
+### Setting up the development environment
 - [Setting up Visual Studio Code](./Setting-up-VSCode)
 - [Setting up version control](./Setting-up-version-control)
 - [Setting up the CTRE Phoenix library](./Setting-up-the-CTRE-Phoenix-library)
 - [Setting up the navX library](./Setting-up-the-navX-library)
+- [Setting up for a new season](./Setting-up-for-a-new-season)
 
 ### Programming basics
 - [Learning Java](./Learning-Java)
