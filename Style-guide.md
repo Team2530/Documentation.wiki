@@ -7,7 +7,7 @@ Code is most readable when it's written in a consistent _style_, especially in a
 - Use **one empty line** to separate sections of code and method definitions. Sections include `import`s, the instance variables, the constructor, and then everything below. You can make subsections of these too, but be careful not to make too many.
 - Try to keep individual lines of code **under 120 characters.** VS Code has a faint grey line as you scroll right to help indicate this. If you need to shorten a line, try creating "temporary" variables to split up and store individual components.
 - Don't forget to remember to **use plenty of comments.** If you think you're using enough comments, you probably need to add more.
-- If you can't remember a specific convention, just look around the code and **use common sense.** As long as it looks okay, it's probably fine.
+- If you can't remember a specific convention or don't understand one yet, just look around the code and **use common sense.** As long as it looks okay, it's probably fine.
 
 You should get in the habit of using `Shift + Alt + F` often - this is a shortcut in VS Code that performs some formatting on your code automatically, such as spacing, bracket placement, and line character limits. This is especially useful when copy-pasting.
 
