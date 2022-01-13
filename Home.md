@@ -40,8 +40,4 @@ Other teams don't need to read these.
 - [Driver Station Dashboard](./DS-Dashboard-Setting)
 - [PCM Troubleshooting](./PCM-Troubleshooting)
 
-***
-
 [Couldn't find what you were looking for?](./What-to-do-in-a-panic-situation)
-
-[How to create documentation](./How-to-create-pages)
