@@ -9,3 +9,7 @@ Follow the instructions on [this page](https://docs.wpilib.org/en/stable/docs/ze
 Go to the Settings tab on the left side of the screen and enter `2530` in the Team Number field. **The robot will not be able to communicate with Driver Station if this is not set.**
 
 ![](https://user-images.githubusercontent.com/56053273/149267432-5cd354e5-b09d-459b-945e-4ac6dcb6c57b.png)
+
+Now connect the drive joystick to your computer and go to the USB tab. **Make sure that the port number shown for the joystick is the same as the port number defined in the robot code.** In this example, if the declaration of the controller is `Joystick stick1 = new Joystick(0);` then you're good to go!
+
+![image](https://user-images.githubusercontent.com/56053273/149868025-7da2a3af-2bee-4ce8-aaf4-47d14b172360.png)
