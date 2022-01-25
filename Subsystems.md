@@ -10,12 +10,12 @@ Subsystems are where methods are created and defined. They're organized by the p
 
 ### To add methods to a subsystem:
 1. Open your subsystem's file.
-2. Go to the very bottom of the file (just before the last bracket) and hit enter a couple of times. Then add a new function:
-* Type `public`. This will allow the function to be used outside of the subsystem file.
-* Type `void` if the function won't return a value. Otherwise, enter the data type you want the function to return.
-* Type your function's name, then immediately afterwards, type a set of parentheses. `()`
-* Inside the parentheses, add your parameters -- inputs that are passed into the function as premade variables. Like normal variables, you need to provide the data type and a parameter name.
-* After the parentheses, type a `{` and press enter. This is where you'll write your function's code. In VSCode, a `}` should automatically appear where it needs to be.
+2. Go to the very bottom of the file (just before the last bracket) and hit enter a couple of times. Then add a new method:
+* Type `public`. This will allow the method to be used outside of the subsystem file.
+* Type `void` if the method won't return a value. Otherwise, enter the data type you want the method to return.
+* Type your method's name, then immediately afterwards, type a set of parentheses. `()`
+* Inside the parentheses, add your parameters -- inputs that are passed into the method as premade variables. Like normal variables, you need to provide the data type and a parameter name.
+* After the parentheses, type a `{` and press enter. This is where you'll write your method's code. In VSCode, a `}` should automatically appear where it needs to be.
 
 ### To call subsystem methods:
 These methods shouldn't actually be run within the subsystem files, only defined. That's what [commands](https://github.com/Team2530/Documentation/wiki/Commands) are for.
