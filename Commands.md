@@ -5,8 +5,6 @@ Commands are where the functions created in the subsystems are actually run. The
 2. Go to the bottom of the context menu that appears and select "Create a new class/command".
 3. In the input box that appears at the top, type/click `Command (New)`.
 4. Give it a relevant name.
-5. Open `RobotContainer.java` and scroll down to where it says `// --- Teleop Commands --- \\`. (If your command is for autonomous, scroll down to the Autonomous Commands section.)
-6. Below the other command declarations, type `private final NAME VARNAME = new NAME();`, where `NAME` is the file name you gave your command and `VARNAME` is a new name to reference in code. If applicable, add any required parameters in the parentheses.
 
 ### To add subsystem functions to a command:
 1. You're going to need to `import` your subsystem functions before you can call them. In the command file, beneath the other `import`s, type `import frc.robot.subsystems.NAME;`, where `NAME` is the file name of your subsystem.
