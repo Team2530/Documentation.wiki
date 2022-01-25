@@ -18,7 +18,7 @@ In VSCode, open the folder you saved the repo to -- hopefully you remember where
 
 You don't need to be familiar with all of this yet, but in case you're curious, here's what each file and folder is for:
 * `Main.java` just starts the program -- you'll probably never need to touch it.
-* `Robot.java` controls what **automatically** happens. There are different "functions" that run at different times, such as when the robot starts, while the robot is running, and during different phases of the FRC game, such as before/during autonomous and teleop. However, besides what's already there, programmers should only add things like diagnostics and logging.
+* `Robot.java` controls what **automatically** happens. There are different "methods" that run at different times, such as when the robot starts, while the robot is running, and during different phases of the FRC game, such as before/during autonomous and teleop. However, besides what's already there, programmers should only add things like diagnostics and logging.
 * `RobotContainer.java` controls everything that the robot actually does. This is where joysticks and buttons are hooked up to their corresponding code. The code run during autonomous and teleop is also hooked up here.
 * `Constants.java` stores things that won't change **while the robot runs**, such as wheel sizes and motor ports. This makes them easy to change while the robot isn't running if needed.
 * Most of the robot's functionality is programmed out within _subsystems_, which are stored in the `subsystems` folder.
