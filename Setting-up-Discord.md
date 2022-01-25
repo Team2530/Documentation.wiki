@@ -3,7 +3,7 @@ Our team uses a Discord server as our primary method of communication. It's impo
 When you finish the steps to join, you should see our "square root of -1" logo on the left side of the screen.
 
 ### Join using the web version
-1. Go to [Discord](https://discordapp.com) and sign in or create an account.
+1. Go to [Discord](https://discord.com) and sign in or create an account.
 2. Ask a team member or mentor for a link or code to join the server.
 
 ### Join using the desktop version
