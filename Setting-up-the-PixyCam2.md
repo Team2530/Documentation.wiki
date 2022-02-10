@@ -13,3 +13,5 @@ If you're using the Pixy with a Raspberry Pi, follow [these instructions](https:
 
 ## API docs
 https://ci.otake.pw/job/Pixy2JavaAPI/javadoc/index.html?overview-tree.html
+
+The concepts are better explained here: https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:full_api
