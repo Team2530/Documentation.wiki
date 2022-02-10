@@ -7,3 +7,6 @@ Further instructions can be found in the "installation docs" underneath the down
 
 ## Configuring hardware
 If you're using the Pixy with a Raspberry Pi, follow [these instructions](https://github.com/Team2530/Documentation/wiki/Setting-up-the-Raspberry-Pi).
+
+## API docs
+https://ci.otake.pw/job/Pixy2JavaAPI/javadoc/index.html?overview-tree.html
