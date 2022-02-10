@@ -31,6 +31,7 @@ Other teams don't need to read these.
 - [Programming the Limelight](./Programming-the-Limelight)
 
 ### Hardware usage/maintenance
+- [Testing motors with Test mode](./Testing-motors-with-Test-mode)
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
 - [Setting up the PixyCam2](./Setting-up-the-PixyCam2)
