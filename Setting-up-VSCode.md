@@ -10,6 +10,12 @@ Once you're done with that, we recommend that you install the Better Comments ex
 2. Search "Better Comments" and click on the one that says "Aaron Bond".
 3. On the description page that pops up, click "Install".
 
+## Updating
+Several updates are made available throughout the build season, which contain important fixes. These updates are often required to be installed come competition time. Luckily, WPILib made it easy to update:
+1. Press the WPILib button in the top-right corner of the screen.
+2. Start typing "Check for WPILib Updates" and select the top option that appears.
+3. Click "Online" in the prompt that appears. If there's an update, just wait for it to do its thing.
+
 ***
 
 ## Using the web version for Chromebooks or other devices (not recommended)
