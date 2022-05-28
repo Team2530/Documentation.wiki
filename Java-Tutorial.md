@@ -107,7 +107,7 @@ class Main {
 This may seem like a lot, but don't worry, It will be broken down into little parts that will make sense in the end.
 
 
-#Java Variables
+# Java Variables
 
 One thing you may have noticed is that each variable, or name that holds a specific value, has a specific keyword before it. Each of these have there own uses. 
 ```
@@ -137,7 +137,7 @@ matrix[1][1] returns 7
 
 Try creating and getting values from your own matrices! Remember that this tutorial is here to help guide you, and a lot can be learned from writing and refining simple code.
 
-#Java Syntax and Printing
+# Java Syntax and Printing
 
 You also may notice the use of `System.out.println();` and the `;`
 
