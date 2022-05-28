@@ -111,17 +111,25 @@ One thing you may have noticed is that each variable, or name that holds a speci
 int apples = 5;
 String bananas = "yellow";
 double x = 1.5;
+int[][] matrix = {{1,3},{2,7}}
 ```
 `int` is used to define numbers without a decimal, so things like 2530 or 517.
+
 `String` defines a collection of characters.
+
 `double` defines a number with a decimal point such as 12.34 or 97.5602
+
 There are also slightly more complex things like int[] or int[][] which represent an array and a matrix respectively. Note that when using arrays or matrices, they don't always have to be numbers, they can also be characters and strings.
+
 `int[]` defines an array of numbers. An array is basically a list of numbers which can be used to make things more compact and minimize the number of variables that are used.
-`int[][]` defines a matrix which can be used to store values, in this case, integers in a specific place in 2D. So, if you have the matrix below and want the 7, you would ask for int[][]'s name at name[1][1]. Note that in many programming languages, the first number or element is called "0"
+
+`int[][]` defines a matrix which can be used to store values, in this case, integers in a specific place in 2D. So, if you have the matrix below and want the 7, you would ask for int[][]'s name (which is matrix in the above example) at the position that you want. Note that in many programming languages, the first number or element is called "0"
 ```
 1  3
 
 2  7
+
+matrix[1][1] returns 7
 ```
 
 Try creating and getting values from your own matrices! Remember that this tutorial is here to help guide you, and a lot can be learned from writing and refining simple code.
