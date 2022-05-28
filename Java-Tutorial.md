@@ -142,7 +142,7 @@ Java uses the semicolon to distinguish between lines, so don't forget to use it 
 
 There are various ways to use `System.out.println()` and the main ones you should know are printing strings and numbers. The third example will print the String, a space, and the number at the end.
 
-You will also notice the use of `//` this is the Java version of comments which can be used to write notes in your code.
+You will also notice the use of `//`. This is the Java version of comments which can be used to write notes in your code. Anything written on the same line as these will be ignored by the program when executing. 
 
 ```
 System.out.println("This will print a string"); // prints the string
