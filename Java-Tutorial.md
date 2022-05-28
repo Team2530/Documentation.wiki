@@ -100,4 +100,7 @@ The code below is the entire program. I would recommend that you put this code i
     }
     return 200;
   }
-}```
+}
+
+This may seem like a lot, but don't worry, I will break it down into little parts that will make sense in the end.
+
