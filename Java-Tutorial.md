@@ -4,8 +4,7 @@ Throughout this Tutorial, a bit of code will be referenced which runs [Langton's
 
 The code below is the entire program. I would recommend that you put this code into some sort of editor so you can see what is going on.
 
-'''
-class Main {
+`class Main {
   public static final String ANSI_RED = "\u001B[31m";
   public static final String ANSI_RESET = "\u001B[0m";
   public static final String ANSI_BLACK = "\u001B[30m";
@@ -101,5 +100,4 @@ class Main {
     }
     return 200;
   }
-}
-'''
+}`
