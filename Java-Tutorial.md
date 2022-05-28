@@ -1,4 +1,4 @@
-Hello! Welcome to Team 2530's Java Tutorial! This is a basic overview of Java programming in general, and more in depth tutorials can be found [here](https://www.w3schools.com/java/) Again, this tutorial will cover the basics of Java programming, but it is recommended that you do some exploring and work on your own.
+Hello! Welcome to Team 2530's Java Tutorial! This is a basic overview of Java programming in general, and more in depth tutorials can be found [here](https://www.w3schools.com/java/). Again, this tutorial will cover the basics of Java programming, but it is recommended that you do some exploring and work on your own.
 
 Throughout this Tutorial, a bit of code will be referenced which runs [Langton's Ant](https://en.wikipedia.org/wiki/Langton%27s_ant).
 
@@ -123,7 +123,7 @@ There are also slightly more complex things like int[] or int[][] which represen
 
 `int[]` defines an array of numbers. An array is basically a list of numbers which can be used to make things more compact and minimize the number of variables that are used.
 
-`int[][]` defines a matrix which can be used to store values, in this case, integers in a specific place in 2D. So, if you have the matrix below and want the 7, you would ask for int[][]'s name (which is matrix in the above example) at the position that you want. Note that in many programming languages, the first number or element is called "0"
+`int[][]` defines a matrix which can be used to store values, in this case, integers in a specific place in 2D. So, if you have the matrix below and want the 7, you would ask for int[][]'s name (which is matrix in the above example) at the position that you want. Note that in many programming languages, the first number or element is called "0". Java Matrices are named row (x wise) then by column (y wise).
 ```
 1  3
 
@@ -133,3 +133,17 @@ matrix[1][1] returns 7
 ```
 
 Try creating and getting values from your own matrices! Remember that this tutorial is here to help guide you, and a lot can be learned from writing and refining simple code.
+
+You also may notice the use of `System.out.println();` and the `;`
+
+Java uses the semicolon to distinguish between lines, so don't forget to use it on nearly every line (Unless the line ends with `{`, but don't worry about those yet)
+
+`System.out.println()` allows the programmer to get feedback about what the program is doing and can be useful for debugging programs and verify that everything is running smoothly.
+
+There are various ways to use `System.out.println()` and the main ones you should know are printing strings and numbers. The third example will print the String, a space, and the number at the end.
+
+```
+System.out.println("This will print a string");
+System.out.println(number);
+System.out.println("Your Number is:" + " " + number);
+```
