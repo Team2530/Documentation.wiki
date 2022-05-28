@@ -2,7 +2,7 @@ Hello! Welcome to Team 2530's Java Tutorial! This is a basic overview of Java pr
 
 Throughout this Tutorial, a bit of code will be referenced which runs [Langton's Ant](https://en.wikipedia.org/wiki/Langton%27s_ant).
 
-The code below is the entire program. It is recommended that you put this code into some sort of editor so you can see what is going on. One that requires an account to be made, but has several nice features is [Replit](https://replit.com)
+The code below is the entire program. It is recommended that you put this code into some sort of editor so you can see what is going on. One that requires an account to be made, but has several nice features is [Replit](https://replit.com).
 
 ```
 class Main {
