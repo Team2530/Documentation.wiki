@@ -15,7 +15,6 @@ class Main {
     int realAntX = matrixSize / 2;
     int realAntY = matrixSize / 2;
     int[] antNew = {0 , 0};
-    boolean switchedDirections = false;
     int matrix[][] = makeMatrix(matrixSize);
     
     // moves before the ant stops
@@ -38,10 +37,6 @@ class Main {
       direction = direction(direction, matrix, realAntX, realAntY);
       // set the matrix to the opposite number
       matrix[realAntX][realAntY] = matrixGet(realAntX, realAntY, matrix);
-       
-    // printMatrix(matrix, matrixSize);
-    // System.out.println();
-    // System.out.println(anty + " " + antx);
     iterations += 1;
   }
   System.out.println();
