@@ -113,12 +113,15 @@ One thing you may have noticed is that each variable, or name that holds a speci
 ```
 int apples = 5;
 String bananas = "yellow";
+boolean perhaps = true;
 double x = 1.5;
 int[][] matrix = {{1,3},{2,7}}
 ```
 `int` is used to define numbers without a decimal, so things like 2530 or 517.
 
 `String` defines a collection of characters.
+
+`boolean` defines a logic operator of either true or false.
 
 `double` defines a number with a decimal point such as 12.34 or 97.5602
 
@@ -235,3 +238,21 @@ public static void driveForward(){
  robot.goForward;
 }
 ```
+
+The start of the method is defined as `public`. This means just what you probably think it does; it can be accessed from anywhere in the file and in others.
+
+`void` means that the method isn't expected to return any number, string, boolean, array, etc. If you wanted to return one of the previously mentioned items, you simply need to replace void with one of the types such as `int` or `boolean`.
+
+Everything inside of the method `driveForward()` will be run each time it is called. You can put `if`, `for`, and `while` loops inside of methods.
+
+You may also need to pass in parameters to a method which is done simply by putting the type you are passing and a name to be referenced as inside the method.
+
+```
+public int multiply(int a, int b){
+ System.out.println(a * b);
+ return a * b;
+}
+```
+
+If you call `multiply(5, 10)`, the method would spit out 50 as its result. Use `return` whenever you have what you need to return, but after a value is returned, none of the following code in the method will be run.
+
