@@ -122,6 +122,8 @@ int[][] matrix = {{1,3},{2,7}}
 
 `double` defines a number with a decimal point such as 12.34 or 97.5602
 
+Note that each uses `=` as an assignment operator, which defines the value of whatever name you gave your variable.
+
 There are also slightly more complex things like int[] or int[][] which represent an array and a matrix respectively. Note that when using arrays or matrices, they don't always have to be numbers, they can also be characters and strings.
 
 `int[]` defines an array of numbers. An array is basically a list of numbers which can be used to make things more compact and minimize the number of variables that are used.
@@ -151,6 +153,38 @@ You will also notice the use of `//`. This is the Java version of comments which
 
 ```
 System.out.println("This will print a string"); // prints the string
-System.out.println(number); // prints the value of `number`
-System.out.println("Your Number is:" + " " + number); prints a string, a space, and the value of `number`
+System.out.println(number); // prints the value of number
+System.out.println("Your Number is:" + " " + number); prints a string, a space, and the value of number
 ```
+
+# Java If and For Statements
+
+Many things in Java use If and For statements, and they make your code run much smoother.
+
+## If Statements
+
+The Java If statenent will run the code inside of if only if certain conditions are met. If you want to do something like move the robot only if it has turned first, you would do something like
+
+```
+if(robot.hasTurned == true){
+ robot.moveForward;
+} else {
+ robot.stop;
+}
+```
+
+Real code won't look exactly as it does above, but you can start to see what is happening.
+
+Note that the `if` statement uses `==` as a comparing operation. Because one `=` is the assignment operator, the `==` is used to compare two sides of the statement. The code above is saying that **if and only if** the robot has turned, it should move forward. If for whatever reason it hasn't accomplished that task, the else statement provides the alternative, the robot has to stop. You may also use `else if` statement to provide another statement if the first one isn't met.
+
+```
+if(robot.hasTurned == true){
+ robot.moveForward;
+} else if(robot.isTuring) {
+ robot.keepTurning;
+} else {
+ robot.stop;
+}
+```
+
+This code is fundamentally the same as before, just with one added twist, if the robot is currently turning, it should keep turning. The `else if` statement provides another option if the first one isn't met instead of the first `if` being the one to handle everything.
