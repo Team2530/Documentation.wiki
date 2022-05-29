@@ -305,7 +305,7 @@ More setup code is performed like printing the matrix with the method `printMatr
 }
 ```
 
-This is the main chunk of the code that isn't the methods below. The while loop runs for as many times as specified by the value of ticks set earlier. Each of the methods will be explained below, so don't worry about those just yet. The position of the ant is is stored into temporary values. Once the loop is done running, a blank print puts a space to make it look nice, and then the final matrix is printed.
+This is the main chunk of the code that isn't the methods below. The while loop runs for as many times as specified by the value of ticks set earlier. Each of the methods will be explained below, so don't worry about those just yet. The position of the ant is stored into temporary values. Once the loop is done running, a blank print puts a space to make it look nice, and then the final matrix is printed.
 
 ```
   public static int[][] makeMatrix(int size){
