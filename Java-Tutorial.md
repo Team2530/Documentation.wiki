@@ -256,3 +256,10 @@ public int multiply(int a, int b){
 
 If you call `multiply(5, 10)`, the method would spit out 50 as its result. Use `return` whenever you have what you need to return, but after a value is returned, none of the following code in the method will be run.
 
+
+# Explaining Langton's Ant
+
+You know now much of everything you need to know about programming in Java. Don't worry if some things still don't make sense; it takes a while and some playing around with code until things will really start to make sense. Once again, if you are stuck or there is something you need to know more about, you can search it up or look at the [W3 Schools Tutorial](https://www.w3schools.com/java).
+
+ 
+
