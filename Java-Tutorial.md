@@ -400,6 +400,6 @@ Now that you know what each method does, it will probably make more sense about 
 }
 ```
 
-Hopefully you found this tutorial helpful! There is a lot that has been left out of this tutorial, so if you need extra help, make a quick search on the interweb. Many programmers use the Internet all the time to see how other people have accomplished the same tasks, and I implore you to take a look at how others approached making Langton's Ant. 
+Hopefully you found this tutorial helpful! There is a lot that has been left out of this tutorial, so if you need extra help, make a quick search on the interwebs. Many programmers use the Internet all the time to see how other people have accomplished the same tasks, and I implore you to take a look at how others approached making Langton's Ant. 
 
-Remember that to really get good at Java Programming takes a lot of time, and don't be afraid of failing! Good luck in you Java adventure!
+Remember that to really get good at Java Programming takes a lot of time, and don't be afraid of failing! Good luck in your Java adventure!
