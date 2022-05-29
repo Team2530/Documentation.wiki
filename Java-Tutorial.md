@@ -161,6 +161,8 @@ System.out.println("Your Number is:" + " " + number); prints a string, a space, 
 
 Many things in Java use If and For statements, and they make your code run much smoother.
 
+Note that all of the Statements and Loops don't use a `;` at the end of the line, but rather a `{`. Anything contained within the boundaries of the end bracket will be run in the loop.
+
 ## If Statements
 
 The Java If statement will run the code inside of if only if certain conditions are met. If you want to do something like move the robot only if it has turned first, you would do something like
