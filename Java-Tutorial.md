@@ -149,7 +149,7 @@ Java uses the semicolon to distinguish between lines, so don't forget to use it 
 
 There are various ways to use `System.out.println()` and the main ones you should know are printing strings and numbers. The third example will print the String, a space, and the number at the end.
 
-You will also notice the use of `//`. This is the Java version of comments which can be used to write notes in your code. Anything written on the same line as these will be ignored by the program when executing. 
+You will also notice the use of `//`. This is the Java version of comments which can be used to write notes in your code. Anything written on the same line as these will be ignored by the program when executing. It is very helpful to comment out your code so others get a general "map" of what is happening, especially if it is hard to understand.
 
 ```
 System.out.println("This will print a string"); // prints the string
@@ -188,3 +188,17 @@ if(robot.hasTurned == true){
 ```
 
 This code is fundamentally the same as before, just with one added twist, if the robot is currently turning, it should keep turning. The `else if` statement provides another option if the first one isn't met instead of the first `if` being the one to handle everything.
+
+## For Loops
+
+For loops are for repeated tasks in a simple sense. A `for` loop will got through a block of code exactly how many times you specify it to, so in our case, it is used to print out all of the values in our matrix.
+
+```
+for(int i = 0; i < 5; i++){
+ int a += 1;
+}
+```
+
+Assuming that our variable a starts at 0, the end result of a will be 5. The first argument is your staring variable; it can be whatever name you would like. It needs to have a value, but it can be something that is defined earlier in the code. The second argument it how long it should run for. Read this as "while i is less than 5" to make it easier to understand. The last argument is what should be done with your variable that you passed in at the start. You can increase it by using `++` or decrease by using `--`.
+
+Also note the use of `+=`. This will increment whatever value you put into the statement by whatever follows it. It is just shorthand and means the same thing as `a = a + 1;`. You can also do `-=` for the same thing except decreasing.
