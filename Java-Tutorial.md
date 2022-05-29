@@ -220,3 +220,18 @@ a+= 1;
 ```
 
 If you run this code, notice that it only prints up to `a is: 4`. This is because now that a is actually five, it isn't less than 5 and the loop ends. If you wanted to get to 5, you would need to change the `<` operator to a `<=` operator.
+
+# Java Methods
+
+Methods are a great way to write reusable code. Methods have specific deceleration, so pay close attention to how they are made. 
+
+Lets say you want a method to make the robot go forward
+
+```
+public static void driveForward(){
+ if(robot.isMoving){
+  robot.stop;
+ }
+ robot.goForward;
+}
+```
