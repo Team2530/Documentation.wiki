@@ -157,13 +157,13 @@ System.out.println(number); // prints the value of number
 System.out.println("Your Number is:" + " " + number); prints a string, a space, and the value of number
 ```
 
-# Java If and For Statements
+# Java Statements and Loops
 
 Many things in Java use If and For statements, and they make your code run much smoother.
 
 ## If Statements
 
-The Java If statenent will run the code inside of if only if certain conditions are met. If you want to do something like move the robot only if it has turned first, you would do something like
+The Java If statement will run the code inside of if only if certain conditions are met. If you want to do something like move the robot only if it has turned first, you would do something like
 
 ```
 if(robot.hasTurned == true){
@@ -202,3 +202,19 @@ for(int i = 0; i < 5; i++){
 Assuming that our variable a starts at 0, the end result of a will be 5. The first argument is your staring variable; it can be whatever name you would like. It needs to have a value, but it can be something that is defined earlier in the code. The second argument it how long it should run for. Read this as "while i is less than 5" to make it easier to understand. The last argument is what should be done with your variable that you passed in at the start. You can increase it by using `++` or decrease by using `--`.
 
 Also note the use of `+=`. This will increment whatever value you put into the statement by whatever follows it. It is just shorthand and means the same thing as `a = a + 1;`. You can also do `-=` for the same thing except decreasing.
+
+## While Loops
+
+While Loops are very useful as they run a given block of code until a certain condition is met.
+
+Note that the syntax looks similar to that of the `if` statement.
+
+```
+int a = 0;
+while(a < 5){
+System.out.println("a is:" + " " + a);
+a+= 1;
+}
+```
+
+If you run this code, notice that it only prints up to `a is: 4`. This is because now that a is actually five, it isn't less than 5 and the loop ends. If you wanted to get to 5, you would need to change the `<` operator to a `<=` operator.
