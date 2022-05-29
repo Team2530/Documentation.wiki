@@ -37,7 +37,7 @@ class Main {
       direction = direction(direction, matrix, realAntX, realAntY);
       // set the matrix to the opposite number
       matrix[realAntX][realAntY] = matrixGet(realAntX, realAntY, matrix);
-    iterations += 1;
+      iterations += 1;
   }
   System.out.println();
   printMatrix(matrix , matrixSize);
@@ -256,5 +256,146 @@ If you call `multiply(5, 10)`, the method would spit out 50 as its result. Use `
 
 You know now much of everything you need to know about programming in Java. Don't worry if some things still don't make sense; it takes a while and some playing around with code until things will really start to make sense. Once again, if you are stuck or there is something you need to know more about, you can search it up or look at the [W3 Schools Tutorial](https://www.w3schools.com/java).
 
- 
+```
+class Main {
+  public static final String ANSI_RED = "\u001B[31m";
+  public static final String ANSI_RESET = "\u001B[0m";
+  public static final String ANSI_BLACK = "\u001B[30m";
+  public static void main(String[] args) {
+    int matrixSize = 75;
+    int direction = 1;
+    int realAntX = matrixSize / 2;
+    int realAntY = matrixSize / 2;
+    int[] antNew = {0 , 0};
+    int matrix[][] = makeMatrix(matrixSize);
+```
 
+The code starts off with the declaration of our class as well as some variables that we will be using throughout the rest of the program. The strings are the beginning are for making colors print in the console. The line `public static void main(String[] args) {` is simply Java's way of telling what gets ran and what is other things. `makeMatrix()` is also called which returns an `int[][]` to serve as the matrix for the ant.
+
+
+```
+    // moves before the ant stops
+    int ticks = 11000;
+
+    
+    System.out.println();
+    printMatrix(matrix , matrixSize);
+    matrix[matrixSize / 2][matrixSize / 2] = 1;
+    System.out.println();
+    int iterations = 0;
+```
+
+More setup code is performed like printing the matrix with the method `printMatrix(matrix, matrixSize)`. When trying to print an actual matrix with `System.out.println()`, you will get something like `[[I@2ff4acd0`. To fix this so you can see the actual values of each of the indices in the matrix, we use a for loop to go through all of the elements.
+
+```
+ while(ticks > iterations){
+      // return new position of ant
+      System.out.println(direction);
+      antNew = moveAnt(realAntX, realAntY, direction);
+      realAntX = antNew[0];
+      realAntY = antNew[1];
+      // determine the direction we want the ant to go
+      direction = direction(direction, matrix, realAntX, realAntY);
+      // set the matrix to the opposite number
+      matrix[realAntX][realAntY] = matrixGet(realAntX, realAntY, matrix);
+      iterations += 1;
+  }
+  System.out.println();
+  printMatrix(matrix , matrixSize);
+}
+```
+
+This is the main chunk of the code that isn't the methods below. The while loop runs for as many times as specified by the value of ticks set earlier. Each of the methods will be explained below, so don't worry about those just yet. The position of the ant is is stored into temporary values. Once the loop is done running, a blank print puts a space to make it look nice, and then the final matrix is printed.
+
+```
+  public static int[][] makeMatrix(int size){
+    return new int[size][size];
+  }
+  public static void printMatrix(int[][] m, int size){
+    for(int i = 0; i < size  ; i++) {
+      System.out.println();
+      for(int a = 0; a < size ; a++){
+        if(m[i][a] == 1) {
+          System.out.print(ANSI_RED + m[i][a] + ANSI_RESET +  " ");
+        } else {
+          System.out.print(ANSI_BLACK + m[i][a] + ANSI_RESET + " ");
+        }
+        
+      }
+    }
+  }
+```
+`makeMatrix(int size)` is really simple, but even simple methods make the code read easier
+
+`printMatrix(int[][] m, int size)` takes the matrix and its size into account. The two for loops work together to loop through the whole matrix. The first loop finishes a line, and the second prints a black "0" or a red "1". If you think about how the loops work together, the second runs for a whole line, and when that is finished, the first one adds one to its value, thus looping to the next line.
+
+```
+  public static int[] moveAnt(int antx, int anty, int dir){
+    if(dir == 1){
+      anty += 1;
+    } else if (dir == 3){
+      anty -= 1;
+    }
+    if (dir == 2){
+      antx += 1;
+    } else if (dir == 4){
+      antx -= 1;
+    }
+    int[] newAnt = {antx, anty};
+    return newAnt;
+  }
+```
+
+`moveAnt(int antx, int anty, int dir)` uses the ant's direction to determine what needs to happen to the ant's position. Depending on the variable `dir` a different value is added to the ants position. At the end, an array is returned to update the real ants position to that calculated in the method.
+
+```
+  public static int direction(int dir, int[][] m , int antx, int anty){
+    if (m[antx][anty] == 1){
+      dir += 1;
+    } else if (m[antx][anty] == 0){
+      dir -= 1;
+    }
+    if(dir > 4) {
+      dir = 1;
+    } else if(dir < 1) {
+      dir = 4;
+    }
+    return dir;
+  }
+```
+
+If you didn't look at the page on [Langton's Ant](https://en.wikipedia.org/wiki/Langton%27s_ant), it is recommended. Basically, if the square is "on", the ant travels clockwise, and if the square is "off", the ant travels counterclockwise. The square is then inverted to be the opposite state of what it was. The first two if statements determine which direction that the ant needs to go, and the others make sure `dir` stays between 1 and 4. 
+
+```
+  public static int matrixGet(int antx, int anty, int[][] m){
+    if(m[antx][anty] == 1){
+      return 0;
+    } else if (m[antx][anty] == 0){
+      return 1;
+    }
+    return 200;
+  }
+}
+```
+
+`matrixGet(int antx, int anty, int[][] m)` gets the opposite value of what the ant is currently sitting on so it can be set in the `while` loop.
+
+Now that you know what each method does, it will probably make more sense about what is happening in the while loop.
+
+```
+ while(ticks > iterations){
+      // return new position of ant
+      System.out.println(direction);
+      antNew = moveAnt(realAntX, realAntY, direction);
+      realAntX = antNew[0];
+      realAntY = antNew[1];
+      // determine the direction we want the ant to go
+      direction = direction(direction, matrix, realAntX, realAntY);
+      // set the matrix to the opposite number
+      matrix[realAntX][realAntY] = matrixGet(realAntX, realAntY, matrix);
+      iterations += 1;
+  }
+  System.out.println();
+  printMatrix(matrix , matrixSize);
+}
+```
