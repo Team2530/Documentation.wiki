@@ -270,7 +270,7 @@ class Main {
     int matrix[][] = makeMatrix(matrixSize);
 ```
 
-The code starts off with the declaration of our class as well as some variables that we will be using throughout the rest of the program. The strings are the beginning are for making colors print in the console. The line `public static void main(String[] args) {` is simply Java's way of telling what gets ran and what is other things. `makeMatrix()` is also called which returns an `int[][]` to serve as the matrix for the ant.
+The code starts off with the declaration of our class as well as some variables that we will be using throughout the rest of the program. The strings are the beginning are for making colors print in the console. The line `public static void main(String[] args) {` is simply Java's way of telling what gets run and what is other things. `makeMatrix()` is also called which returns an `int[][]` to serve as the matrix for the ant.
 
 
 ```
