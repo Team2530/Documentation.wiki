@@ -4,6 +4,9 @@ The Limelight is a highly capable camera. It can be used as a general-purpose dr
 
 The official Limelight documentation can be found at http://docs.limelightvision.io/en/latest/networktables_api.html.
 
+Programming The LimeLight:
+https://docs.limelightvision.io/en/latest/networktables_api.html
+
 Some other quick links:
 - http://limelight.local:5801/ (config panel, must be connected to robot)
 - http://limelight.local:5802/ (camera view)
