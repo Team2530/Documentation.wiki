@@ -30,6 +30,7 @@ Other teams don't need to read these.
 - [Programming motors](./Programming-motors)
 - [Joysticks and buttons](./Joysticks-and-buttons)
 - [Programming the Limelight](./Programming-the-Limelight)
+- [PhotonVison](./PhotonVision)
 
 ### Hardware usage/maintenance
 - [Testing motors with Test mode](./Testing-motors-with-Test-mode)
