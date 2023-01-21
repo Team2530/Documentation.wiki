@@ -41,5 +41,6 @@ Other teams don't need to read these.
 - [Raspberry Pi Document Location and Basic Commands](./Raspberry-Pi-Document-Location-and-Basic-Commands)
 
 ### Troubleshooting
+- [`.gitignore` doesn't work](./%60.gitignore%60-doesn't-work)
 - [Driver Station Dashboard](./DS-Dashboard-Setting)
 - [PCM Troubleshooting](./PCM-Troubleshooting)
