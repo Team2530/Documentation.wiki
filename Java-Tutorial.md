@@ -165,7 +165,7 @@ Note that all of the Statements and Loops don't use a `;` at the end of the line
 
 The Java If statement will run the code inside of it if and only if certain conditions are met. If you want to do something like move the robot only if it has turned first, you would do something like
 
-```
+```java
 if(robot.hasTurned == true){
  robot.moveForward;
 } else {
@@ -177,7 +177,7 @@ Real code won't look exactly as it does above, but you can start to see what is 
 
 Note that the `if` statement uses `==` as a comparing operation. Because one `=` is the assignment operator, the `==` is used to compare two sides of the statement. The code above is saying that **if and only if** the robot has turned, it should move forward. If for whatever reason it hasn't accomplished that task, the else statement provides the alternative, the robot has to stop. You may also use `else if` statement to provide another statement if the first one isn't met.
 
-```
+```java
 if(robot.hasTurned == true){
  robot.moveForward;
 } else if(robot.isTurning) {
@@ -225,7 +225,7 @@ Methods are a great way to write reusable code. Methods have specific decelerati
 
 Lets say you want a method to make the robot go forward
 
-```
+```java
 public static void driveForward(){
  if(robot.isMoving){
   robot.stop;
