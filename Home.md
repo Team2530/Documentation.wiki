@@ -33,6 +33,7 @@ Other teams don't need to read these.
 - [PhotonVison](./PhotonVision)
 
 ### Hardware usage/maintenance
+- [Installing RevLib Client](https://docs.revrobotics.com/sparkmax/rev-hardware-client/getting-started-with-the-rev-hardware-client)
 - [Testing motors with Test mode](./Testing-motors-with-Test-mode)
 - [Phoenix Tuner/Phoenix Lifeboat Use](./Phoenix-Tuner-Use)
 - [Updating the RoboRIO](./Updating-the-RoboRIO)
