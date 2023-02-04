@@ -1,11 +1,6 @@
 # Welcome to the FRC Team 2530 Programming Documentation!
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/116770284/216777219-e0680329-224b-454a-b755-707eed94ad2d.svg" height=200px>
-  <source media="(prefers-color-scheme: light)" srcset="https://frcteam2530.org/assets/images/logo.svg" height=200px>
-  <img alt="Shows a black logo in light color mode and a white one in dark color mode." src="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png" height=200px>
-</picture>
-
+<img src="https://user-images.githubusercontent.com/116770284/216777461-d6618507-27f9-415b-9f14-2be387658675.svg" height=200px/>
 
 ### Looking to learn about FRC programming? Great!
 If you're new to our team, please read these first.
