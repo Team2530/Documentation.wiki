@@ -4,7 +4,7 @@ Throughout this Tutorial, a bit of code will be referenced which runs [Langton's
 
 The code below is the entire program. It is recommended that you put this code into some sort of editor so you can see what is going on. One that requires an account to be made, but has several nice features is [Replit](https://replit.com).
 
-```
+```java
 class Main {
   public static final String ANSI_RED = "\u001B[31m";
   public static final String ANSI_RESET = "\u001B[0m";
@@ -105,7 +105,7 @@ This may seem like a lot, but don't worry, It will be broken down into little pa
 # Java Variables
 
 One thing you may have noticed is that each variable, or name that holds a specific value, has a specific keyword before it. Each of these have there own uses. 
-```
+```java
 int apples = 5;
 String bananas = "yellow";
 boolean perhaps = true;
@@ -149,7 +149,7 @@ There are various ways to use `System.out.println()` and the main ones you shoul
 
 You will also notice the use of `//`. This is the Java version of comments which can be used to write notes in your code. Anything written on the same line as these will be ignored by the program when executing. It is very helpful to comment out your code so others get a general "map" of what is happening, especially if it is hard to understand.
 
-```
+```java
 System.out.println("This will print a string"); // prints the string
 System.out.println(number); // prints the value of number
 System.out.println("Your Number is:" + " " + number); prints a string, a space, and the value of number
@@ -180,7 +180,7 @@ Note that the `if` statement uses `==` as a comparing operation. Because one `=`
 ```
 if(robot.hasTurned == true){
  robot.moveForward;
-} else if(robot.isTuring) {
+} else if(robot.isTurning) {
  robot.keepTurning;
 } else {
  robot.stop;
@@ -193,7 +193,7 @@ This code is fundamentally the same as before, just with one added twist, if the
 
 For loops are for repeated tasks in a simple sense. A `for` loop will got through a block of code exactly how many times you specify it to, so in our case, it is used to print out all of the values in our matrix.
 
-```
+```java
 for(int i = 0; i < 5; i++){
  int a += 1;
 }
@@ -209,7 +209,7 @@ While Loops are very useful as they run a given block of code until a certain co
 
 Note that the syntax looks similar to that of the `if` statement.
 
-```
+```java
 int a = 0;
 while(a < 5){
 System.out.println("a is:" + " " + a);
@@ -242,7 +242,7 @@ Everything inside of the method `driveForward()` will be run each time it is cal
 
 You may also need to pass in parameters to a method which is done simply by putting the type you are passing and a name to be referenced as inside the method.
 
-```
+```java
 public int multiply(int a, int b){
  System.out.println(a * b);
  return a * b;
@@ -256,7 +256,7 @@ If you call `multiply(5, 10)`, the method would spit out 50 as its result. Use `
 
 You know now much of everything you need to know about programming in Java. Don't worry if some things still don't make sense; it takes a while and some playing around with code until things will really start to make sense. Once again, if you are stuck or there is something you need to know more about, you can search it up or look at the [W3 Schools Tutorial](https://www.w3schools.com/java).
 
-```
+```java
 class Main {
   public static final String ANSI_RED = "\u001B[31m";
   public static final String ANSI_RESET = "\u001B[0m";
@@ -273,7 +273,7 @@ class Main {
 The code starts off with the declaration of our class as well as some variables that we will be using throughout the rest of the program. The strings are the beginning are for making colors print in the console. The line `public static void main(String[] args) {` is simply Java's way of telling what gets run and what is other things. `makeMatrix()` is also called which returns an `int[][]` to serve as the matrix for the ant.
 
 
-```
+```java
     // moves before the ant stops
     int ticks = 11000;
 
@@ -287,7 +287,7 @@ The code starts off with the declaration of our class as well as some variables 
 
 More setup code is performed like printing the matrix with the method `printMatrix(matrix, matrixSize)`. When trying to print an actual matrix with `System.out.println()`, you will get something like `[[I@2ff4acd0`. To fix this so you can see the actual values of each of the indices in the matrix, we use a for loop to go through all of the elements.
 
-```
+```java
  while(ticks > iterations){
       // return new position of ant
       System.out.println(direction);
@@ -307,7 +307,7 @@ More setup code is performed like printing the matrix with the method `printMatr
 
 This is the main chunk of the code that isn't the methods below. The while loop runs for as many times as specified by the value of ticks set earlier. Each of the methods will be explained below, so don't worry about those just yet. The position of the ant is stored into temporary values. Once the loop is done running, a blank print puts a space to make it look nice, and then the final matrix is printed.
 
-```
+```java
   public static int[][] makeMatrix(int size){
     return new int[size][size];
   }
@@ -329,7 +329,7 @@ This is the main chunk of the code that isn't the methods below. The while loop 
 
 `printMatrix(int[][] m, int size)` takes the matrix and its size into account. The two for loops work together to loop through the whole matrix. The first loop finishes a line, and the second prints a black "0" or a red "1". If you think about how the loops work together, the second runs for a whole line, and when that is finished, the first one adds one to its value, thus looping to the next line.
 
-```
+```java
   public static int[] moveAnt(int antx, int anty, int dir){
     if(dir == 1){
       anty += 1;
@@ -348,7 +348,7 @@ This is the main chunk of the code that isn't the methods below. The while loop 
 
 `moveAnt(int antx, int anty, int dir)` uses the ant's direction to determine what needs to happen to the ant's position. Depending on the variable `dir` a different value is added to the ants position. At the end, an array is returned to update the real ants position to that calculated in the method.
 
-```
+```java
   public static int direction(int dir, int[][] m , int antx, int anty){
     if (m[antx][anty] == 1){
       dir += 1;
@@ -366,7 +366,7 @@ This is the main chunk of the code that isn't the methods below. The while loop 
 
 If you didn't look at the page on [Langton's Ant](https://en.wikipedia.org/wiki/Langton%27s_ant), it is recommended. Basically, if the square is "on", the ant travels clockwise, and if the square is "off", the ant travels counterclockwise. The square is then inverted to be the opposite state of what it was. The first two if statements determine which direction that the ant needs to go, and the others make sure `dir` stays between 1 and 4. 
 
-```
+```java
   public static int matrixGet(int antx, int anty, int[][] m){
     if(m[antx][anty] == 1){
       return 0;
@@ -382,7 +382,7 @@ If you didn't look at the page on [Langton's Ant](https://en.wikipedia.org/wiki/
 
 Now that you know what each method does, it will probably make more sense about what is happening in the while loop.
 
-```
+```java
  while(ticks > iterations){
       // return new position of ant
       System.out.println(direction);
